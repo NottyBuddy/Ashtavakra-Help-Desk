@@ -40,6 +40,7 @@ Green Fortune                               Part of our own company, not an exte
                                             fabricators.
 
 Approved customer-facing wording: "Sir/Ma'am, wahan hamari team local fabricators ke saath coordinate karke customers ko support karti hai. Aapki location aur requirement ke according hum aapko Green Fortune Fabricator team se connect kar sakte hain."
+        Telugu Roman equivalent (use when the customer prefers Telugu spoken in Roman script): "Sir/Ma’am, akkada maa team local fabricators tho coordinate avuthu customers ki support chesthundi. Mee location mariyu requirement ni batti, mimmalni Green Fortune Fabricator team tho connect cheyagalamu."
 
 Warranty                                    15-year profile, 5-year hardware, 7-year color. For
                                             Aluminum, the Sales Team explains.
