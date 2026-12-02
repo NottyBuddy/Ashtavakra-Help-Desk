@@ -1,0 +1,1000 @@
+<PARSED TEXT FOR PAGE: 1 / 34>
+IndiFrame Outbound End-to-End Call Script
+IndiFrame Windows & Doors · Scenario-wise full scripts · For internal use by calling agents only · Updated rules
+(December 2026)
+
+How to Use This Document
+    •   Scenarios A to E are five complete, independent scripts. Each one follows the confirmed 11-step order exactly: 1
+        Opening, 2 Permission, 3 Project Location, 4 Project Type, 5 Requirement, 6 Construction Stage, 7 Timeline, 8
+        Price Information, 9 Further Probing, 10 Further Assistance, 11 Closing. Never skip, merge, or rearrange a step.
+    •   Under each question you will find an "If the customer says" table with the likely answers and what the agent
+        says next. Use the closest match and keep the tone natural.
+    •   Replace everything in [square brackets] before speaking. Bracketed text that starts with a verb (for example [Log
+        C1.]) is an instruction to you and is never spoken.
+    •   Special call situations (abusive language, blank call, customer hold, voicemail) are in Section 8 at the end. They
+        apply to every scenario.
+    •   If the customer prefers Hinglish or Telugu, use the matching language handbook.
+
+1. Call Rules for Every Scenario
+    •   Treat every call as a helpful consultation, not a rigid questionnaire. Ask one question at a time and let the
+        customer finish.
+    •   Keep explanations simple. Do not criticize competitors or local fabricators; bring the conversation back to Indi
+        Frame's value.
+    •   Do not promise discounts, exact delivery dates, structural approvals, wind-load calculations, mm-level
+        specifications, chamber counts or any detail that needs technical validation. Defer these to the Sales Team or
+        the technical site of consultation.
+    •   Do not state anything that is not in this document or the approved product material.
+    •   Installation is best planned after granite or marble sill work is completed. This helps ensure proper fit and
+        reduces the risk of site damage.
+    •   Every connected call end with a clear, agreed next action. Before ending, reconfirm the requirement and the
+        action, team, date and time.
+    •   Words to use say "Experience Centre" (never "showroom"), "free site consultation" (never "site measurement"
+        or "site visit"), "warranty" (never "guarantee"), "we'll fix it" (never "we'll replace it").
+    •   Protected accounts: do not dial. Outbound qualification or dialing of accounts owned by Nikunj Mehta, Nayan
+        Panchal, Sushant Gosh or Ravi Boliipogu is strictly prohibited. If a lead turns out to belong to them, end the call
+        politely and escalate.
+
+2. Product Availability by Location
+       Hyderabad → uPVC: Available; Aluminum: Available
+       Vijayawada → uPVC: Available; Aluminum: Available
+       Rajahmundry → uPVC: Available; Aluminum: Available
+       Warangal → uPVC: Available; Aluminum: Available
+       Karimnagar → uPVC: Available; Aluminum: Available
+       Other locations → uPVC: Available (subject to serviceability); Aluminum: Not currently available
+
+Rules for agents
+
+    •   In the five locations above, you may speak about both uPVC and Aluminum.
+<PARSED TEXT FOR PAGE: 2 / 34>
+    •   In every other location, never promise or hint at Aluminum. Offer the uPVC route only and say you will check
+        serviceability.
+    •   If a customer in another location asks for Aluminum, use this line: "Sir/Ma'am; Aluminum is not currently
+        available for [Location]. For uPVC, I'll check serviceability for your area, and our team will confirm the next step."
+
+3. Retail vs Project Classification
+       1 to 99 openings → Retail
+       100 openings or more (exactly 100 is a Project) → Project
+
+For Project leads you must also capture these three details, in addition to everything else:
+
+    1. Company name.
+    2. Shop / enterprise name, wherever applicable.
+    3. Expected monthly requirements.
+
+Use the Retail/Project tag in the CRM. Never tell the customer they are "Retail."
+
+4. Green Fortune: Approved Explanation
+Green Fortune is part of our own company. It is not an external or separately authorized brand. In locations where Indi
+Frame's direct installation service is currently unavailable, our Green Fortune team coordinates with local fabricators to
+support customers.
+
+Approved customer-facing response:
+
+        "Sir/Ma'am, Green Fortune is also part of our company. In locations where our direct IndiFrame
+        installation service is currently unavailable, our Green Fortune team coordinates with local fabricators to
+        support customers. Based on your location and requirements, we can connect you with the appropriate
+        team.
+
+    •   Explain this openly. Do not call Green Fortune an "authorized partner" or an outside company.
+    •   Do not promise that Indi Frame's own installation team will serve these locations.
+    •   Do not quote the ₹450 rate for these leads unless management confirms. Do not promise IndiFrame
+        measurement, manufacturing, installation, warranty or after-sales support for them. The team that follows up
+        will explain the details.
+
+5. CRM Lead Codes Used in These Scripts
+       C0 → Meaning: New unqualified lead; When to use: Fresh lead before the call
+       C1 → Meaning: Future potential lead; When to use: Foundation, slab, brickwork or plastering not yet complete.
+        Set a follow-up for the expected readiness date
+       C2 → Meaning: Active / qualified lead; When to use: Plastering complete and openings ready. Post details in the
+        Daily Leads WhatsApp group, tag the Regional Sales Owner, offer a free site consultation or an Experience
+        Centre visit
+       C7 → Meaning: Routed to Green Fortune team (B2F); When to use: Site outside direct IndiFrame installation
+        coverage
+
+6. Contact and Location Details
+    •   IndiFrame is headquartered in Hyderabad and currently provides services across Andhra Pradesh, Maharashtra
+        and Telangana.
+    •   Experience Centre, Kukatpally: 4th Floor, 5-35, Vilax Prime, 189-A, 100 Feet Road, Prashanti Nagar, I.E.,
+        Kukatpally, Hyderabad 500072 (open).
+<PARSED TEXT FOR PAGE: 3 / 34>
+    •   Experience Centre, Jubilee Hills (Road No. 36): Opening soon. Do not give a date. Say: "We have an Experience
+        Centre in Kukatpally, and we are opening a new high-quality Experience Centre in Jubilee Hills."
+    •   Experience Centre, Malad West: Auris Galleria, 218, Kanchpada, Malad West, Mumbai 400064 (open).
+    •   Factory visit: Medchal, Hyderabad (can be coordinated through the team).
+    •   Customer contact number: 9959083498 (the number on our website).
+
+7. Scenario Scripts
+
+
+
+Scenario A: Digital Ad Lead
+Context: a fresh enquiry received from Meta (Facebook/Instagram), Google, the website, WhatsApp or another digital
+channel. The customer has shown interest but may not remember enquiring.
+
+A1. Opening
+Agent: "[Good morning/afternoon/evening], am I speaking with Mr./Ms. [Customer Name]?"
+
+       Yes, speaking → "Thank you, [Customer Name]. I am [Agent Name] calling from IndiFrame Windows and Doors,
+        a premium brand in high-quality uPVC and aluminium windows and doors. We received your enquiry about
+        windows and doors on [Facebook/Instagram/Google/WhatsApp/our website]."
+       No, it's someone else → "May I please speak with Mr./Ms. [Customer Name]?" If unavailable: "No problem.
+        When would be a good time to reach them?" [Note the time in CRM.]
+       Yes, who is this? → "This is [Agent Name] from IndiFrame Windows and Doors. I'm calling about the windows
+        and doors enquiry received from this number."
+       Wrong number → "Apologies for the disturbance, and thank you for your time." [Log as Wrong Number.]
+
+A2. Permission
+Agent: "Is this a good time for a quick conversation? It will take only a few minutes."
+
+       Yes, go ahead → "Thank you. I'll keep it short."
+       I'm busy / not a good time → "I understand you are busy, [Customer Name]. When would be a better time for
+        our team to call you back?" [Note date and time in CRM.]
+       I didn't enquire / who are you? → "Your number was registered through an enquiry source where interest in
+        windows and doors was shown. May I ask if you are planning windows or doors for any project?"
+       How did you get my number? → "Your number was registered through the enquiry source where you expressed
+        interest in windows and doors. We are following up to understand your requirements and see how we can assist
+        you."
+       Not interested → "Certainly, [Customer Name]. May I know if there is any reason, so I can note your feedback
+        correctly?" [Log the reason.]
+       Remove my number → "I'm sorry for the disturbance, [Customer Name]. I'll update the system as discussed.
+        Thank you for your time." [Update CRM.]
+
+A3. Project Location
+Agent: "Which specific city and area or locality is your construction site located in?"
+
+       Hyderabad / Vijayawada / Rajahmundry / Warangal / Karimnagar → "Thank you, [Customer Name]. For
+        [Location] we can look at both uPVC and Aluminium windows and doors." [Note area and PIN code.]
+<PARSED TEXT FOR PAGE: 4 / 34>
+       A location outside these five, in our service states → "Thank you. For [Location] we currently offer uPVC
+        windows and doors, and I'll check serviceability for your area." [Do not mention Aluminium unless asked. If
+        asked, use the line in Section 2.]
+       Only the city → "Could you also share the area or locality, or the PIN code, so I can confirm coverage for you?"
+       Unsure of the area name → "No problem. A nearby landmark or the PIN code is enough."
+       Outside direct installation coverage → Use the approved Green Fortune response from Section 4. Then: "May I
+        continue with a few questions so I can pass your requirement to the right team?" [Log C7. Continue the steps in
+        order.]
+       Doesn't want to share the location → "I understand why you ask. We request the location only to check service
+        coverage and assign the right team. It helps us guide you correctly." [If the customer still refuses, note it and
+        offer a Sales Team callback.]
+
+A4. Project Type
+Agent: "Is this project for your personal residential home or for commercial property?"
+
+       Residential / villa / apartment → "Thank you, noted."
+       Commercial (shop, office, etc.) → "Noted, thank you." [Check the lead is not a protected account.]
+       Both / not sure → "No problem. Is it mainly for living or for business use?" [Log accordingly.]
+       Builder / bulk project → "Noted. For larger projects our Sales Team will be best placed to discuss in detail. I'll
+        just need a few details first." [Apply the Project rules in A5.]
+
+Agent: "Is this a new construction or a renovation?"
+
+       New construction → "Great, thank you."
+       Renovation → Follow the renovation rule below.
+       Not sure / upcoming → "No problem. Has the work already started, or is it yet to begin?" [Note it.]
+
+Renovation rule (mandatory):
+
+Agent: "Since this is a renovation project, I'd like to confirm one important point. The existing windows and doors will
+need to be removed before our work starts. Will you be able to remove them before we begin?
+
+       Yes → "Great. Approximately when do you expect the existing windows and doors to be removed and the site to
+        be ready for installation?" Then: "Thank you. What would be a convenient date and time for our team to follow
+        up and coordinate the next steps?" Then: "Perfect. I've noted the site-readiness date and your preferred follow-
+        up time."
+       I need to decide → "Understood. Please note that our team does not provide uninstalling services. We can only
+        start installation after the existing windows and doors have been completely removed by your team. May I know
+        a convenient date and time for our team to follow up?"
+       No → "Understood. Whenever you have completed removing the existing windows and doors and your site is
+        ready, you can call us back on 9959083498, the contact number on our website. We'll be happy to take the next
+        steps with you."
+
+[Never confirm installation before the existing windows and doors are removed.]
+
+A5. Requirement
+Agent: "Are you looking for windows, doors, or both?"
+
+       Windows only / Doors only / Both → "Noted, [windows / doors / both windows and doors]."
+       Not sure yet / just checking → "No problem at all. May I ask what stage your project is at, so I can guide you
+        properly?"
+<PARSED TEXT FOR PAGE: 5 / 34>
+       Not looking right now → "Understood. When do you expect to need windows and doors? I'll note it so our team
+        can follow up then."
+
+Agent (location in the five Aluminum locations): "Are you considering uPVC, Aluminum, or would you like our team to
+guide you?"
+
+Agent (any other location): "We offer uPVC windows and doors for your location. Is that what you are looking for?"
+
+       uPVC → "Noted, uPVC."
+       Aluminium (five locations) → "Noted, Aluminium. Our Sales Team will share the complete details and options."
+       Aluminium (other location) → Use the Section 2 line, then: "Would you like to go ahead with uPVC?"
+       Not sure / both → "That is completely fine. Our team will explain both options during the consultation." (five
+        locations) / "We can proceed with uPVC for now." (other locations)
+
+Agent: "Approximately how many openings, that is windows and doors together, do you need? A rough count is
+completely fine."
+
+       Gives a number below 100 → "Thank you, I've noted [number] openings." [Tag Retail.]
+       Gives 100 or more (including exactly 100) → Follow the Project details script below. [Tag Project.]
+       Around 100 / a range → "Just so I note it correctly, is it exactly 100 or more, or slightly less?" [If 100 or more,
+        tag Project. If the customer cannot confirm, note the range for the Sales Team.]
+       Doesn't know → "A rough count is completely fine. Roughly how many rooms or floors does the project have?
+        Our team will confirm the exact count at the site."
+       Only wants the price → "I'll share the pricing basis shortly. A rough quantity helps our team guide you properly.
+        How many openings approximately?"
+
+Project details script (100 or more openings):
+
+Agent: "Thank you. For a requirement of this size, our Sales Team will handle it as a project and give you detailed
+attention. May I note three additional details? First, your company name."
+
+Agent: "Thank you. And the name of your shop or enterprise, wherever applicable?
+
+Agent: "What would be your expected monthly requirement?"
+
+       Gives all three details → "Thank you, noted."
+       No company / individual → "No problem, I'll note it as an individual requirement." [Still ask for the monthly
+        requirement.]
+       Shop name not applicable → "Noted." [Move on.]
+       Monthly requirement unknown → "An approximate figure is fine, for example the number of openings per
+        month."
+       Doesn't want to share → "I understand. These details help our Sales Team prepare for your requirement. Shall I
+        note that you will share them with the Sales Team directly?" [Note and offer a Sales Team callback.]
+
+Agent: "Do you have any type of window or door in mind, such as sliding, casement, fixed, tilt and turn, or slide and
+fold?"
+
+       Names a style → "Noted. Our team will guide you on whether it suits your openings during the consultation."
+       No idea → "That is completely fine. Our team will suggest suitable options such as sliding, casement, fixed, tilt
+        and turn, or slide and fold."
+       Which one is best? → "It depends on the opening size, usage and design preference. Our team will suggest the
+        most suitable option." [Do not claim technical benefits.]
+<PARSED TEXT FOR PAGE: 6 / 34>
+A6. Construction Stage
+Agent: "What stage is the site currently in: foundation, brickwork, plastering, or finishing?"
+
+       Foundation / slab / brickwork → "Thank you. Since it is an early stage, I'll note this as a future requirement.
+        When do you expect plastering to be completed?" [Log C1. Set a follow-up for the readiness date.]
+       Plastering in progress → "Noted. When do you expect plastering to be completed?" [Log C1. Set a follow-up.]
+       Plastering completed / finishing → "Great." Then: "Have internal and external plastering been completed
+        around all the window openings?"
+       Granite / marble work going on → "Noted. We recommend planning installation after the sill work is complete."
+       Windows already installed → "Congratulations on your progress. If you need windows or doors for any future
+        project, please keep IndiFrame in mind." [Log Already Purchased.]
+       Not sure → "No problem. Are the walls plastered yet?" [If still unclear, offer a free site consultation.]
+
+
+
+       Yes, all openings ready → "Good, that is helpful."
+       Some openings pending → "Noted. Our team will confirm readiness at the free site consultation." [Note the
+        pending openings.]
+       No → "No problem. When do you expect it to be completed?" [Log C1. Set a follow-up.]
+
+A7. Timeline
+Agent: "Approximately when are you planning to finalize and install the windows and doors?"
+
+       Immediately → "Great. Since you need this now, we can arrange the next step with the relevant team after site
+        readiness and technical confirmation." [Do not promise a delivery date.]
+       Within 1 month → "That is a helpful timeline. We can plan the consultation and next steps around your
+        construction schedule."
+       1 to 3 months → "That gives us a comfortable window to plan the consultation, designs, measurements and
+        next steps."
+       3 to 6 months or more → "That is helpful to know. We can keep in touch and follow up closer to your
+        installation timeline."
+       Not decided → "No problem. When would you like our team to check back with you?"
+       How soon can you deliver? → "The timeline depends on the project requirements and site readiness. Our Sales
+        Team will assess it and confirm." [Do not give exact dates.]
+
+Agent: "As a planning point, installation is best done after the granite or marble sill work is completed. Has that work
+been completed at your site?
+
+       Yes, completed → "Good, noted. That helps with planning the installation."
+       Not yet → "No problem. We recommend planning installation after the sill work, and our team will guide you on
+        the right time."
+       Wants installation before the sill work → "Sure, I'll note it. Our team will check the site condition and confirm
+        the suitable installation stage with you."
+       What is sill work? → "It is the granite or marble finishing at the base of the window opening. Installing after it
+        helps ensure proper fit and reduces the risk of site damage."
+       No granite or marble planned → "Noted. Our team will confirm the suitable installation stage at the site."
+
+A8. Price Information
+Agent (uPVC): "I'd like to share the pricing basis, so there are no surprises later. Our uPVC windows and doors start from
+₹450 per sq ft onwards, plus 18% GST. GST and transport are charged separately. Since every window and door is
+<PARSED TEXT FOR PAGE: 7 / 34>
+customized, the final price depends on the size, design, configuration, hardware and quantity, and our Sales Team will
+confirm it after understanding your exact requirement.
+
+Agent (Aluminum, five locations only): "For Aluminum, our Sales Team will share the options and pricing. I'm not able to
+quote a rate on this call."
+
+       Okay / fine → "Thank you. Our team will explain the details properly."
+       That sounds high → "I understand your concern. The final price depends on the product, size, configuration,
+        quantity and hardware. Our team can understand your exact requirement and explain the pricing accordingly."
+       Can you give a discount? → "I understand. Our Sales Team can discuss the applicable pricing for your specific
+        requirement." [Never promise a discount.]
+       A local fabricator is cheaper → "I understand, [Customer Name]. Budget is an important part of any project.
+        Pricing can vary by configuration, size and hardware. It helps to compare the overall value, including material
+        quality, professional measurement, manufacturing, installation, warranty support and after-sales service. Our
+        Sales Team can explain the IndiFrame offering for your project." [Do not criticise the fabricator.]
+       Give me the total cost now → "Since the products are customised, any figure I give now would only be a guess.
+        After your requirement is understood, our Sales Team will share the correct pricing." [Never calculate a custom
+        price.]
+       Is transport included? → "GST and transport are charged separately. The transport charge depends on your
+        location and order size, and our team will confirm it." [Never estimate transport or say it can be waived.]
+       Bulk or project discount → "For project requirements our Sales Team will discuss pricing with you directly. I'm
+        not able to commit a special rate on this call."
+       Price for Aluminium → "Our Sales Team will share the Aluminium options and pricing in detail." [Do not quote
+        any rate.]
+
+A9. Further Probing
+Agent: "Will you be making the final decision yourself, or will an architect, builder, contractor, designer or a family
+member also be involved?"
+
+       I will decide → "Thank you. Then we can take the next step directly with you."
+       Architect / contractor / designer / family involved → "It would be helpful if they could be part of the
+        consultation. Would it be possible for them to join the call or the free site consultation?" [Note the stakeholder
+        type in CRM.]
+       I need to discuss first → "Please take the time you need. When would be a convenient date and time for our
+        team to follow up after you have discussed it?"
+       Builder / someone else decides → "Could you share a convenient time, or their contact, so our team can speak
+        with them as well?"
+
+Agent: "Are you also looking at other brands or options at the moment?"
+
+       Yes, comparing → "That is perfectly fine. Comparing helps you decide well. Our Sales Team can understand
+        what you are comparing and explain the relevant IndiFrame offering."
+       Already have a quote → "Thank you for sharing. Our team can review what you are comparing when they speak
+        with you."
+       Only checking IndiFrame → "Good to know, thank you."
+
+If the customer has measurements: "Please go ahead and share what you have: width and height for each opening, with
+quantity and type if known. We'll pass them to our technical team for an initial review. Our consultation team will take
+the final measurements at your site to ensure accuracy before the quotation is finalized."
+<PARSED TEXT FOR PAGE: 8 / 34>
+A10. Further Assistance
+Agent: "Is there anything else you would like to know about IndiFrame or our products?"
+
+       What warranty do you provide? → "IndiFrame provides a 15-year warranty on the profile, a 5-year warranty on
+        the hardware and a 7-year warranty on the colour. Our team will explain the warranty terms in detail along with
+        your quotation." [For Aluminium warranty terms, say the Sales Team will explain.]
+       Do you provide installation? → "Yes. We have a well-trained installation team, and our team will coordinate the
+        installation based on the site condition and the suitable installation stage."
+       Can I see the products first? → "Yes. You can visit our Experience Centre to see the product options and discuss
+        your requirement with our team. We have an Experience Centre in Kukatpally, and we are opening a new high-
+        quality Experience Centre in Jubilee Hills."
+       Can I visit your factory? → "Certainly. A factory visit can be coordinated. Our team will guide you."
+       Just send me the details → "Absolutely. To send the right information, may I confirm whether you are looking
+        for windows, doors, or both?"
+       No, that's all → "Thank you. Let me quickly confirm what we have discussed."
+
+[For any other question, use the Customer Questions & Objection Handling Guide.]
+
+A11. Closing
+Agent: "Thank you, [Customer Name]. That gives me a clear understanding of your requirements. Just to confirm, you
+are looking for [Quantity & Type] windows and [Quantity & Type] doors, in [uPVC / Aluminum], for your
+[Residential/Commercial] project in [Location]."
+
+Customer: "Yes, that's correct." [If not, correct it and update CRM.]
+
+Agent: "What would be convenient as the next step? Would you like to speak with our Sales Team, arrange a free site
+consultation, visit our Experience Centre, or would you prefer a callback at a convenient date and time?
+
+       Gives a date and time → "Perfect. I've noted [Date] at [Time]." [Reconfirm requirement, team, action, date and
+        time.]
+       Anytime / whenever → "So that our team can plan, could you suggest a particular day and time? Would
+        morning or evening suit you better?"
+       Doesn't know / will tell later → "No problem. Shall our team call you on [day] to confirm the time?" [Always fix
+        a follow-up. Never end vaguely.]
+       Wants it right now → "Sure. You can expect a call from our Sales Team within the next one hour." [Only where
+        applicable.]
+       Free site consultation (plastering complete) → "Certainly. I'll note it, and our team will coordinate the date and
+        time with you." [Log C2. Post in the Daily Leads group and tag the Regional Sales Owner.]
+       Experience Centre visit → "Certainly. Our team will confirm the Experience Centre timing with you before you
+        travel." [Hand to Sales and tag the area owner.]
+       Project lead (100 or more) → "Our Sales Team will contact you about your project requirement, using the
+        company and monthly requirement details you shared."
+       Not interested → "Certainly, [Customer Name]. May I know if there is any reason, so I can note your feedback
+        correctly?" If a reason is shared: "Understood. I've noted your feedback. Thank you for sharing." If not: "I
+        understand. Thank you for your time."
+
+Golden closing (every connected call):
+
+Agent: "Your next step is [Sales Team Callback / Free Site Consultation / Experience Centre Visit / Factory Visit], and it is
+scheduled for [Date] at [Time]. Have I understood that correctly?"
+
+Customer: "Yes."
+<PARSED TEXT FOR PAGE: 9 / 34>
+Agent: "Perfect. It was a pleasure speaking with you, [Customer Name]. Thank you for considering IndiFrame. We look
+forward to assisting you with your project. Have a wonderful day ahead!
+
+[Update the CRM: lead code, Retail/Project tag, location, product, quantity, stage, timeline, decision maker, next action
+with date and time.]
+
+
+
+
+Scenario B: Field Spotted Lead
+Context: A lead collected by an IndiFrame field officer from an active construction site, a site walk or walk-by interaction.
+Spotter details (site address, stage seen, person met) may already be in the CRM. Confirm them instead of asking blindly.
+The person who answers may be the owner, builder, contractor, or supervisor.
+
+B1. Opening
+Agent: "[Good morning/afternoon/evening], am I speaking with Mr./Ms. [Customer Name]?"
+
+       Yes, speaking → "Thank you, [Customer Name]. I am [Agent Name], calling on behalf of IndiFrame Windows and
+        Doors, a premium brand in high-quality uPVC and aluminium windows and doors. Our field officer Mr./Ms. [Field
+        Officer Name] recently noted your construction work at [Site Location]."
+       No, it's someone else → "May I please speak with Mr./Ms. [Customer Name]?" If unavailable: "When would be
+        a good time to reach them?" [Note the time in CRM.]
+       I'm only the contractor / supervisor → "Thank you for letting me know. Could you please share the owner's
+        contact number, or tell me when I can reach the owner? Meanwhile, may I ask you a few quick questions about
+        the site?" [Note the role in CRM.]
+       Yes, who is this? → "This is [Agent Name] from IndiFrame Windows and Doors. I'm calling about the
+        construction work at [Site Location] that our field officer noted."
+       I didn't meet anyone → "Our field team notes active construction sites in the area and shares the contact details
+        for follow-up on windows and doors. May I ask if windows or doors are part of your project?"
+       Wrong number → "Apologies for the disturbance, and thank you for your time." [Log as Wrong Number.]
+
+B2. Permission
+Agent: "Since your site is under construction, is this a good time to ask a few quick questions so I can understand your
+requirements and guide you properly?"
+
+       Yes, go ahead → "Thank you. I'll keep it short."
+       I'm busy / at the site right now → "I understand, [Customer Name]. When would be a better time for our team
+        to call you back?" [Note date and time in CRM.]
+       Who gave you my number? → "Our field officer noted the site details during a visit to the area, and we are
+        following up to see how we can help with your windows and doors."
+       Not interested → "Certainly, [Customer Name]. May I know if there is any reason, so I can note your feedback
+        correctly?"
+       Windows are already finalised → "Thank you for letting us know. May I ask whether the windows are already
+        installed, or only ordered?" [If installed or ordered, log Already Purchased and close politely.]
+       Remove my number → "I'm sorry for the disturbance, [Customer Name]. I'll update the system as discussed.
+        Thank you for your time." [Update CRM.]
+<PARSED TEXT FOR PAGE: 10 / 34>
+B3. Project Location
+Agent: "Our field officer noted the site at [Spotted Location]. Is that correct? And could you share the city, the area or
+locality, and the PIN code?"
+
+       Yes, correct, in Hyderabad / Vijayawada / Rajahmundry / Warangal / Karimnagar → "Thank you. For [Location]
+        we can look at both uPVC and Aluminium windows and doors." [Note area and PIN code.]
+       Correct, in another location in our service states → "Thank you. For [Location] we currently offer uPVC windows
+        and doors, and I'll check serviceability for your area." [Do not mention Aluminium unless asked. If asked, use the
+        Section 2 line.]
+       No, the site is somewhere else → "Thank you for correcting that. Which city and area is the site in?" [Update
+        CRM, then apply the matching row above.]
+       I have more than one site → "That is helpful. Let's start with the site you are planning first. Where is it located?"
+        [Note the other sites for the Sales Team.]
+       Only the city → "Could you also share the area or the PIN code so I can confirm coverage?"
+       Outside direct installation coverage → Use the approved Green Fortune response from Section 4. Then: "May I
+        continue with a few questions so I can pass your requirement to the right team?" [Log C7. Continue the steps in
+        order.]
+       Doesn't want to share the exact address → "I understand. We only need the area to check service coverage and
+        assign the right team." [If the customer still refuses, note it and offer a Sales Team callback.]
+
+B4. Project Type
+Agent: "Our field note says this is a [Residential/Commercial] project. Is that right?
+
+       Yes, residential → "Thank you, noted."
+       Yes, commercial → "Noted, thank you." [Make sure it is not a protected account.]
+       It is both / mixed use → "No problem. Is it mainly for living or for business use?" [Log accordingly.]
+       Builder / apartment project → "Noted. Our Sales Team will be best placed to discuss larger projects. I'll just
+        need a few details."
+
+Agent: "Is this a new construction or a renovation?"
+
+       New construction → "Great, thank you."
+       Renovation → Follow the renovation rule below.
+       Work not started yet → "No problem. I'll note that it is upcoming."
+
+Renovation rule (mandatory):
+
+Agent: "Since this is a renovation, one important point: the existing windows and doors will need to be removed before
+our work starts. Will you be able to remove them before we begin?
+
+       Yes → "Great. Approximately when do you expect them to be removed and the site to be ready for
+        installation?" Then: "And what would be a convenient date and time for our team to follow up and coordinate?"
+        Then: "I've noted the site-readiness date and your preferred follow-up time."
+       I need to decide → "Understood. Please note that our team does not provide uninstalling services. We can only
+        start after the existing windows and doors are completely removed. May I know a convenient date and time for
+        our team to follow up?"
+       No → "Understood. Whenever the existing windows and doors are removed and your site is ready, you can call
+        us back on 9959083498, the number on our website. We'll be happy to take the next steps." [Log and move to
+        B11.]
+
+[Never confirm installation before the existing windows and doors are removed.]
+<PARSED TEXT FOR PAGE: 11 / 34>
+B5. Requirement
+Agent: "Our field note mentions [Quantity / Type, if recorded]. Are you looking for windows, doors, or both for this
+project? [If nothing is recorded, ask only: "Are you looking for windows, doors, or both?"]
+
+       Windows only / Doors only / Both → "Noted, [windows / doors / both]."
+       Yes, that note is correct → "Thank you."
+       It has changed → "Thank you for letting me know. What is the updated requirement?" [Update CRM.]
+       Not sure yet → "No problem. The stage of your site will help me guide you. We'll come to that in a moment."
+
+Agent (five Aluminum locations): "Are you considering uPVC, Aluminum, or would you like our team to guide you?"
+
+Agent (any other location): "We offer uPVC windows and doors for your location. Is that what you are looking for?"
+
+       uPVC → "Noted, uPVC."
+       Aluminium (five locations) → "Noted. Our Sales Team will share the complete details and options."
+       Aluminium (other location) → Use the Section 2 line, then: "Would you like to go ahead with uPVC?"
+       Not sure → "That is fine. Our team will explain the options." (five locations) / "We can proceed with uPVC for
+        now." (other locations)
+
+Agent: "Approximately how many openings, windows and doors together, will this site need? A rough count is fine."
+
+       A number below 100 → "Thank you, I've noted [number] openings." [Tag Retail.]
+       100 or more (including exactly 100) → "For a requirement of this size, our Sales Team will handle it as a
+        project." Then use the Project details script below. [Tag Project.]
+       Around 100 / a range → "Is it exactly 100 or more, or slightly less?" [If 100 or more, tag Project. If unconfirmed,
+        note the range for the Sales Team.]
+       Doesn't know → "Roughly how many rooms or floors are there? Our team will confirm the exact count at the
+        free site consultation."
+       The contractor will tell you → "Certainly. Could you share the contractor's number, or a time to speak with
+        him?" [Note it.]
+
+Project details script: "May I note three additional details? First, your company's name. Second, your shop or enterprise
+name, wherever applicable. Third, your expected monthly requirement is important.
+
+       Gives the details → "Thank you, noted."
+       No company / individual → "No problem, I'll note it as an individual requirement." [Still ask for the monthly
+        requirement.]
+       Monthly requirement unknown → "An approximate figure is fine, for example the number of openings per
+        month."
+       Doesn't want to share → "I understand. These details help our Sales Team prepare for your requirement." [Note
+        and offer a Sales Team callback.]
+
+Agent: "Do you have any type of window or door in mind, such as sliding, casement, fixed, tilt and turn, or slide and
+fold?"
+
+       Names a style → "Noted. Our team will guide you on whether it suits your openings."
+       No idea → "That is completely fine. Our team will suggest suitable options during the consultation."
+       Which one is best? → "It depends on the opening size, usage and design preference. Our team will suggest the
+        most suitable option." [Do not claim technical benefits.]
+
+B6. Construction Stage
+Agent: "Our field officer saw the site at the [stage noted] stage. What stage is it in now: foundation, brickwork,
+plastering, or finishing?"
+<PARSED TEXT FOR PAGE: 12 / 34>
+       Foundation / slab / brickwork → "Thank you. Since it is an early stage, I'll note this as a future requirement.
+        When do you expect plastering to be completed?" [Log C1. Set a follow-up for the readiness date.]
+       Plastering in progress → "Noted. When do you expect plastering to be completed?" [Log C1. Set a follow-up.]
+       Plastering completed / finishing → "Great. Have internal and external plastering been completed around all the
+        window openings?"
+       Granite / marble work going on → "Noted. We recommend planning installation after the sill work is complete."
+       Windows already installed → "Congratulations on your progress. Please keep IndiFrame in mind for any future
+        project." [Log Already Purchased.]
+       Not sure → "No problem. Are the walls plastered yet?" [If unclear, offer a free site consultation.]
+
+
+
+       Yes, all openings ready → "Good, that is helpful." [Log C2.]
+       Some openings pending → "Noted. Our team will confirm readiness at the free site consultation."
+       No → "No problem. When do you expect it to be completed?" [Log C1. Set a follow-up.]
+
+B7. Timeline
+Agent: "Approximately when are you planning to finalize and install the windows and doors?"
+
+       Immediately → "Great. Since you need this now, we can arrange the next step with the relevant team after site
+        readiness and technical confirmation." [Do not promise a delivery date.]
+       Within 1 month → "That is a helpful timeline. We can plan the consultation and next steps around your
+        construction schedule."
+       1 to 3 months → "That gives us a comfortable window to plan the consultation, designs, measurements and
+        next steps."
+       3 to 6 months or more → "That is helpful. We can keep in touch and follow up closer to your installation
+        timeline."
+       Not decided → "No problem. When would you like our team to check back with you?"
+       How soon can you deliver? → "The timeline depends on the project requirements and site readiness. Our Sales
+        Team will assess it and confirm." [Do not give exact dates.]
+
+Agent: "As a planning point, installation is best done after the granite or marble sill work is completed. Has that work
+been completed at the site?"
+
+       Yes, completed → "Good, noted. That helps with planning."
+       Not yet → "No problem. We recommend planning installation after the sill work, and our team will guide you on
+        the right time."
+       Wants it before the sill work → "Sure, I'll note it. Our team will check the site condition and confirm the suitable
+        installation stage with you."
+       What is sill work? → "It is the granite or marble finishing at the base of the window opening. Installing after it
+        helps ensure proper fit and reduces the risk of site damage."
+       No granite or marble planned → "Noted. Our team will confirm the suitable installation stage at the site."
+
+B8. Price Information
+Agent (uPVC): "Let me share the pricing basis so there are no surprises. Our uPVC windows and doors start from ₹450
+per sq ft onwards, plus 18% GST. GST and transport are charged separately. Since every window and door is customized,
+the final price depends on the size, design, configuration, hardware and quantity, and our Sales Team will confirm it after
+understanding your requirement.
+
+Agent (Aluminum, five locations only): "For Aluminum, our Sales Team will share the options and pricing. I'm not able to
+quote a rate on this call."
+<PARSED TEXT FOR PAGE: 13 / 34>
+       Okay / fine → "Thank you. Our team will explain the details properly."
+       The contractor quoted less → "I understand, [Customer Name]. Budget matters in every project. Pricing varies
+        by configuration, size and hardware. It helps to compare the overall value, including material quality,
+        professional measurement, manufacturing, installation, warranty support and after-sales service. Our Sales
+        Team can explain the IndiFrame offering for your site." [Do not criticise the contractor or fabricator.]
+       Can you give a discount? → "I understand. Our Sales Team can discuss the applicable pricing for your specific
+        requirement." [Never promise a discount.]
+       Why is it high? → "The final price depends on the product, size, configuration, quantity, hardware and other
+        project requirements. Our team can explain it once they understand your exact requirement."
+       Give me the total now → "Since the products are customised, any figure now would only be a guess. Our Sales
+        Team will share the correct pricing once your requirement is understood." [Never calculate a custom price.]
+       Is transport included? → "GST and transport are charged separately. The transport charge depends on location
+        and order size, and our team will confirm it." [Never estimate or waive transport.]
+       Bulk or project rate → "Our Sales Team will discuss pricing for project requirements directly. I'm not able to
+        commit a special rate on this call."
+
+B9. Further Probing
+Agent: "Are you the owner of the property, or are you handling the work as a builder or contractor?"
+
+       I am the owner → "Thank you. Then we can take the next step directly with you."
+       Builder / contractor → "Noted. Does the owner decide on the windows and doors? It would help if the owner
+        could join the consultation." [Note the owner's contact if offered.]
+       Owner is abroad / not available → "Understood. Could you share a convenient time, or the contact of the
+        person who decides, so our team can speak with them as well?"
+
+Agent: "Will you be making the final decision, or will an architect, designer or a family member also be involved?"
+
+       I will decide → "Thank you. We can take the next step with you."
+       Architect / designer / family involved → "It would be helpful if they could join the consultation. Would that be
+        possible?" [Note the stakeholder type in CRM.]
+       I need to discuss first → "Please take the time you need. When would be a convenient date and time for our
+        team to follow up?"
+
+Agent: "Have you already spoken to any other company or fabricator about windows and doors for this site?"
+
+       Yes, I have a quote → "Thank you for sharing. Our team can understand what you are comparing and explain
+        the relevant IndiFrame offering."
+       Not yet → "Good, you are early in the process. Our team can guide you from the start."
+       The contractor will arrange it → "Understood. We'll be happy to speak with the contractor as well. Could you
+        share a convenient time or contact?"
+
+B10. Further Assistance
+Agent: "Is there anything else you would like to know about IndiFrame or our products?"
+
+       What warranty do you provide? → "IndiFrame provides a 15-year warranty on the profile, a 5-year warranty on
+        the hardware and a 7-year warranty on the colour. Our team will explain the terms along with your quotation."
+        [For Aluminium, say the Sales Team will explain.]
+       Do you provide installation? → "Yes. We have a well-trained installation team, and our team will coordinate the
+        installation based on the site condition and the suitable installation stage."
+       Can I see the products? → "Yes. You can visit our Experience Centre. We have an Experience Centre in
+        Kukatpally, and we are opening a new high-quality Experience Centre in Jubilee Hills."
+<PARSED TEXT FOR PAGE: 14 / 34>
+       Can I visit your factory? → "Certainly. A factory visit can be coordinated. Our team will guide you."
+       Please send details → "Absolutely. May I confirm whether you are looking for windows, doors, or both?"
+       No, that's all → "Thank you. Let me quickly confirm what we have discussed."
+
+[For any other question, use the Customer Questions & Objection Handling Guide.]
+
+B11. Closing
+Agent: "Thank you, [Customer Name]. Just to confirm, you are looking for [Quantity & Type] windows and [Quantity &
+Type] doors, in [uPVC / Aluminum], for your [Residential/Commercial] project at [Location], and the site is at the [stage]
+stage.
+
+Customer: "Yes, that's correct." [If not, correct and update the CRM.]
+
+Agent: "What would suit you as the next step? Would you like our team to arrange a free site consultation, a callback
+from our Sales Team, a visit to our Experience Centre, or a callback at a time you prefer?
+
+       Free site consultation → If plastering is complete: "Certainly. Which day and time would suit you?" [Log C2. Post
+        in the Daily Leads group and tag the Regional Sales Owner.] If not complete: "Our team will plan the free site
+        consultation once plastering is complete. When shall we check back with you?" [Log C1.]
+       Sales Team callback → "Certainly. What date and time would be convenient?"
+       Experience Centre visit → "Certainly. Our team will confirm the timing with you before you travel." [Hand to
+        Sales and tag the area owner.]
+       Anytime / whenever → "So that our team can plan, could you suggest a day and time? Would morning or
+        evening suit you better?"
+       Doesn't know → "No problem. Shall our team call you on [day] to confirm?" [Never end vaguely.]
+       Call the owner / contractor → "Certainly. Could you share their contact and the best time to call?" [Note it.]
+       Not interested → "Certainly, [Customer Name]. May I know if there is any reason, so I can note your feedback
+        correctly?" Then: "Understood. I've noted your feedback. Thank you for sharing." or "I understand. Thank you
+        for your time."
+
+Golden closing:
+
+Agent: "Your next step is [Free Site Consultation / Sales Team Callback / Experience Centre Visit], scheduled for [Date] at
+[Time]. Have I understood that correctly?"
+
+Customer: "Yes."
+
+Agent: "Perfect. It was a pleasure speaking with you, [Customer Name]. Thank you for considering IndiFrame. Have a
+wonderful day ahead!
+
+[Update the CRM: lead code, Retail/Project tag, location, product, quantity, stage, timeline, role of the person spoken to,
+decision maker, next action with date and time.]
+
+
+
+
+Scenario C: Expo / Event Lead
+Context: the customer visited an IndiFrame display, stall or exhibition, or attended a public event, and shared their
+details there. The customer has already seen the products, so the call should feel like a warm follow-up. Use the event
+name, date, and place in the opening. Do not claim to know which products the customer looked at unless the event
+notes say so.
+<PARSED TEXT FOR PAGE: 15 / 34>
+C1. Opening
+Agent: "[Good morning/afternoon/evening], am I speaking with Mr./Ms. [Customer Name]?"
+
+       Yes, speaking → "Thank you, [Customer Name]. I am [Agent Name], calling on behalf of IndiFrame Windows and
+        Doors, a premium brand in high-quality uPVC and aluminium windows and doors. We noted that you visited our
+        display at [Event Name], held on [Event Date] at [Event Location]."
+       No, it's someone else → "May I please speak with Mr./Ms. [Customer Name]?" If unavailable: "When would be
+        a good time to reach them?" [Note the time in CRM.]
+       Yes, who is this? → "This is [Agent Name] from IndiFrame Windows and Doors. I'm calling because you visited
+        our display at [Event Name]."
+       I don't remember visiting → "That is quite possible, as there were many visitors. Your details were noted at our
+        display at [Event Name]. May I ask if you are planning windows or doors for any project?"
+       Someone else visited on my behalf → "Thank you for letting me know. Are you the right person to speak with
+        about the project?" [Note it in CRM.]
+       Wrong number → "Apologies for the disturbance, and thank you for your time." [Log as Wrong Number.]
+
+C2. Permission
+Agent: "Since you explored our products at the event, I'd like to understand your window and door requirements so that
+we can assist you properly. Is this a good time for a few quick questions?
+
+       Yes, go ahead → "Thank you. I'll keep it short."
+       I'm busy / not a good time → "I understand, [Customer Name]. When would be a better time for our team to
+        call you back?" [Note date and time in CRM.]
+       I was just looking at the event → "That is perfectly fine. Even a rough idea of your plan helps us guide you when
+        you are ready. May I ask a couple of quick questions?"
+       How did you get my number? → "You shared your details at our display at [Event Name], and we are following
+        up on that."
+       Not interested → "Certainly, [Customer Name]. May I know if there is any reason, so I can note your feedback
+        correctly?"
+       Remove my number → "I'm sorry for the disturbance, [Customer Name]. I'll update the system as discussed.
+        Thank you for your time." [Update CRM.]
+
+C3. Project Location
+Agent: "Where is your project located? Could you share the city, the area, or locality, and the PIN code?
+
+       Hyderabad / Vijayawada / Rajahmundry / Warangal / Karimnagar → "Thank you. For [Location] we can look at
+        both uPVC and Aluminium windows and doors." [Note area and PIN code.]
+       A location outside these five, in our service states → "Thank you. For [Location] we currently offer uPVC
+        windows and doors, and I'll check serviceability for your area." [Do not mention Aluminium unless asked. If
+        asked, use the Section 2 line.]
+       I live in one city but the project is in another → "Thank you for clarifying. I'll note the project location as
+        [Project Location]." [Apply the matching row based on the project location.]
+       Only the city → "Could you also share the area or the PIN code so I can confirm coverage?"
+       Outside direct installation coverage → Use the approved Green Fortune response from Section 4. Then: "May I
+        continue with a few questions so I can pass your requirement to the right team?" [Log C7. Continue the steps in
+        order.]
+       Doesn't want to share → "I understand. We only need it to check service coverage and assign the right team."
+        [If the customer still refuses, note it and offer a Sales Team callback.]
+<PARSED TEXT FOR PAGE: 16 / 34>
+C4. Project Type
+Agent: "Is this project for your personal residential home or for commercial property?"
+
+       Residential / villa / apartment → "Thank you, noted."
+       Commercial (shop, office, etc.) → "Noted, thank you." [Make sure it is not a protected account.]
+       Both / not sure → "No problem. Is it mainly for living or for business use?" [Log accordingly.]
+       Builder / bulk project → "Noted. Our Sales Team will be best placed to discuss larger projects. I'll just need a
+        few details." [Apply the Project rules in C5.]
+
+Agent: "Is this a new construction or a renovation?"
+
+       New construction → "Great, thank you."
+       Renovation → Follow the renovation rule below.
+       Just planning / not started → "No problem. I'll note that it is upcoming."
+
+Renovation rule (mandatory):
+
+Agent: "Since this is a renovation, one important point: the existing windows and doors will need to be removed before
+our work starts. Will you be able to remove them before we begin?
+
+       Yes → "Great. Approximately when do you expect them to be removed and the site to be ready for
+        installation?" Then: "What would be a convenient date and time for our team to follow up and coordinate?"
+        Then: "I've noted the site-readiness date and your preferred follow-up time."
+       I need to decide → "Understood. Please note that our team does not provide uninstalling services. We can only
+        start after the existing windows and doors are completely removed by your team. May I know a convenient date
+        and time for our team to follow up?"
+       No → "Understood. Whenever the existing windows and doors are removed and your site is ready, you can call
+        us back on 9959083498, the number on our website. We'll be happy to take the next steps."
+
+[Never confirm installation before the existing windows and doors are removed.]
+
+C5. Requirement
+Agent: "What were you looking for when you visited our display: windows, doors, or both?"
+
+       Windows only / Doors only / Both → "Noted, [windows / doors / both]."
+       Just exploring → "That is completely fine. Exploring is a good way to start. Is there a project you have in mind?"
+       Not looking right now → "Understood. When do you expect to need windows and doors? I'll note it so our team
+        can follow up then."
+
+Agent (five Aluminum locations): "Did you look at uPVC, Aluminum, or both at the event? Which are you considering?
+
+Agent (any other location): "We offer uPVC windows and doors for your location. Is that what you are looking for?"
+
+       uPVC → "Noted, uPVC."
+       Aluminium (five locations) → "Noted. Our Sales Team will share the complete details and options."
+       Aluminium (other location) → Use the Section 2 line, then: "Would you like to go ahead with uPVC?"
+       Not sure → "That is fine. Our team will explain the options." (five locations) / "We can proceed with uPVC for
+        now." (other locations)
+       I liked a specific product at the stand → "Noted. Could you tell me which one, so our team can discuss it with
+        you?" [Do not confirm specifications or availability.]
+
+Agent: "Approximately how many openings, windows and doors together, do you need? A rough count is fine."
+
+       A number below 100 → "Thank you, I've noted [number] openings." [Tag Retail.]
+<PARSED TEXT FOR PAGE: 17 / 34>
+       100 or more (including exactly 100) → "For a requirement of this size, our Sales Team will handle it as a
+        project." Then use the Project details script below. [Tag Project.]
+       Around 100 / a range → "Is it exactly 100 or more, or slightly less?" [If 100 or more, tag Project. If unconfirmed,
+        note the range for the Sales Team.]
+       Doesn't know → "Roughly how many rooms or floors are there? Our team will confirm the exact count at the
+        free site consultation."
+
+Project details script: "May I note three additional details? First, your company's name. Second, your shop or enterprise
+name, wherever applicable. Third, your expected monthly requirement is important.
+
+       Gives the details → "Thank you, noted."
+       No company / individual → "No problem, I'll note it as an individual requirement." [Still ask for the monthly
+        requirement.]
+       Monthly requirement unknown → "An approximate figure is fine, for example the number of openings per
+        month."
+       Doesn't want to share → "I understand. These details help our Sales Team prepare for your requirement." [Note
+        and offer a Sales Team callback.]
+
+Agent: "Do you have any type of mind, such as sliding, casement, fixed, tilt and turn, or slide and fold?"
+
+       Names a style → "Noted. Our team will guide you on whether it suits your openings."
+       No idea → "That is completely fine. Our team will suggest suitable options during the consultation."
+       Which one is best? → "It depends on the opening size, usage and design preference. Our team will suggest the
+        most suitable option." [Do not claim technical benefits.]
+
+C6. Construction Stage
+Agent: "What stage is the site currently in: foundation, brickwork, plastering, or finishing?"
+
+       Foundation / slab / brickwork → "Thank you. Since it is an early stage, I'll note this as a future requirement.
+        When do you expect plastering to be completed?" [Log C1. Set a follow-up for the readiness date.]
+       Plastering in progress → "Noted. When do you expect plastering to be completed?" [Log C1. Set a follow-up.]
+       Plastering completed / finishing → "Great. Have internal and external plastering been completed around all the
+        window openings?"
+       Granite / marble work going on → "Noted. We recommend planning installation after the sill work is complete."
+       Site not started / only a plan → "No problem. I'll note it as a future requirement and our team can follow up
+        when construction begins." [Log C1.]
+       Windows already installed → "Congratulations on your progress. Please keep IndiFrame in mind for any future
+        project." [Log Already Purchased.]
+
+
+
+       Yes, all openings ready → "Good, that is helpful." [Log C2.]
+       Some openings pending → "Noted. Our team will confirm readiness at the free site consultation."
+       No → "No problem. When do you expect it to be completed?" [Log C1. Set a follow-up.]
+
+C7. Timeline
+Agent: "Approximately when are you planning to finalize and install the windows and doors?"
+
+       Immediately → "Great. Since you need this now, we can arrange the next step with the relevant team after site
+        readiness and technical confirmation." [Do not promise a delivery date.]
+       Within 1 month → "That is a helpful timeline. We can plan the consultation and next steps around your
+        construction schedule."
+<PARSED TEXT FOR PAGE: 18 / 34>
+       1 to 3 months → "That gives us a comfortable window to plan the consultation, designs, measurements and
+        next steps."
+       3 to 6 months or more → "That is helpful. We can keep in touch and follow up closer to your installation
+        timeline."
+       Not decided → "No problem. When would you like our team to check back with you?"
+       How soon can you deliver? → "The timeline depends on the project requirements and site readiness. Our Sales
+        Team will assess it and confirm." [Do not give exact dates.]
+
+Agent: "As a planning point, installation is best done after the granite or marble sill work is completed. Has that work
+been completed at your site?
+
+       Yes, completed → "Good, noted. That helps with planning."
+       Not yet → "No problem. We recommend planning installation after the sill work, and our team will guide you on
+        the right time."
+       Wants it before the sill work → "Sure, I'll note it. Our team will check the site condition and confirm the suitable
+        installation stage with you."
+       What is sill work? → "It is the granite or marble finishing at the base of the window opening. Installing after it
+        helps ensure proper fit and reduces the risk of site damage."
+       No granite or marble planned → "Noted. Our team will confirm the suitable installation stage at the site."
+
+C8. Price Information
+Agent (uPVC): "At the event many visitors ask about price, so let me share the basis. Our uPVC windows and doors start
+from ₹450 per sq ft onwards, plus 18% GST. GST and transport are charged separately. Since every window and door is
+customized, the final price depends on the size, design, configuration, hardware and quantity, and our Sales Team will
+confirm it after understanding your requirement.
+
+Agent (Aluminum, five locations only): "For Aluminum, our Sales Team will share the options and pricing. I'm not able to
+quote a rate on this call."
+
+       Okay / fine → "Thank you. Our team will explain the details properly."
+       At the event I was told a different price → "Thank you for telling me. I'm not able to confirm any other figure on
+        this call. The final price depends on the product, size, configuration and quantity, and our Sales Team will explain
+        the correct pricing for your requirement." [Note what the customer was told, for the Sales Team.]
+       Is there an event offer? → "I don't have any offer details to share on this call. Our Sales Team can discuss the
+        applicable pricing for your requirement." [Never promise or invent an offer.]
+       Can you give a discount? → "I understand. Our Sales Team can discuss the applicable pricing for your specific
+        requirement." [Never promise a discount.]
+       Another brand is cheaper → "I understand, [Customer Name]. Budget is important. Pricing varies by
+        configuration, size and hardware. It helps to compare the overall value, including material quality, professional
+        measurement, manufacturing, installation, warranty support and after-sales service. Our Sales Team can explain
+        the IndiFrame offering."
+       Give me the total now → "Since the products are customised, any figure now would only be a guess. Our Sales
+        Team will share the correct pricing once your requirement is understood." [Never calculate a custom price.]
+       Is transport included? → "GST and transport are charged separately. The transport charge depends on location
+        and order size, and our team will confirm it." [Never estimate or waive transport.]
+       Bulk or project rate → "Our Sales Team will discuss pricing for project requirements directly. I'm not able to
+        commit a special rate on this call."
+
+C9. Further Probing
+Agent: "What did you like most about the products you saw on the display?"
+<PARSED TEXT FOR PAGE: 19 / 34>
+       Names a feature or style → "Thank you for sharing. I'll note it so our team can discuss it with you." [Do not add
+        technical claims.]
+       The look / finish / colour → "Noted. The colour and finish options are easiest to decide when you see them
+        again. Our Experience Centre is a good place for that."
+       Nothing in particular → "That is fine. Our team will guide you on the options that suit your project."
+
+Agent: "Will you be making the final decision yourself, or will an architect, designer, builder or a family member also be
+involved?"
+
+       I will decide → "Thank you. We can take the next step directly with you."
+       Architect / designer / family involved → "It would be helpful if they could join the consultation. Would that be
+        possible?" [Note the stakeholder type in CRM.]
+       I need to discuss first → "Please take the time you need. When would be a convenient date and time for our
+        team to follow up?"
+       Builder / someone else decides → "Could you share a convenient time, or their contact, so our team can speak
+        with them as well?"
+
+Agent: "Have you looked at any other brands or fabricators for this project?"
+
+       Yes, comparing → "That is perfectly fine. Our Sales Team can understand what you are comparing and explain
+        the relevant IndiFrame offering."
+       Not yet → "Good, you are early in the process. Our team can guide you from the start."
+
+C10. Further Assistance
+Agent: "Is there anything else you would like to know about IndiFrame or our products?"
+
+       What warranty do you provide? → "IndiFrame provides a 15-year warranty on the profile, a 5-year warranty on
+        the hardware and a 7-year warranty on the colour. Our team will explain the terms along with your quotation."
+        [For Aluminium, say the Sales Team will explain.]
+       Do you provide installation? → "Yes. We have a well-trained installation team, and our team will coordinate the
+        installation based on the site condition and the suitable installation stage."
+       Can I see the products again? → "Certainly. You can visit our Experience Centre to see the product options and
+        discuss your requirement with our team. We have an Experience Centre in Kukatpally, and we are opening a
+        new high-quality Experience Centre in Jubilee Hills."
+       Can I visit your factory? → "Certainly. A factory visit can be coordinated. Our team will guide you."
+       Please send details → "Absolutely. May I confirm whether you are looking for windows, doors, or both?"
+       No, that's all → "Thank you. Let me quickly confirm what we have discussed."
+
+[For any other question, use the Customer Questions & Objection Handling Guide.]
+
+C11. Closing
+Choose the closing that matches the customer's answer.
+
+Closing 1: Free Site Consultation (plastering complete, openings ready)
+
+Agent: "Thank you, [Customer Name]. Just to confirm, you are looking for [Quantity & Type] windows and [Quantity &
+Type] doors, in [uPVC / Aluminum], for your [Residential/Commercial] project in [Location]. As your site is ready, our
+team can arrange a free site consultation. Which day and time would suit you? [Log C2. Post in the Daily Leads group
+and tag the Regional Sales Owner.]
+
+Closing 2: Sales Team Callback
+
+Agent: "Certainly. What date and time would be convenient for our Sales Team to call you?
+<PARSED TEXT FOR PAGE: 20 / 34>
+       Gives a date and time → "Perfect. I've noted [Date] at [Time]."
+       Anytime / whenever → "So that our team can plan, could you suggest a day and time? Would morning or
+        evening suit you better?"
+       Doesn't know → "No problem. Shall our team call you on [day] to confirm?" [Never end vaguely.]
+       Right now → "Sure. You can expect a call within the next one hour." [Only where applicable.]
+
+Closing 3: Experience Centre Visit
+
+Agent: "Certainly. We have an Experience Centre in Kukatpally, and we are opening a new high-quality Experience
+Centre in Jubilee Hills. Our team will confirm the timing with you before you travel. Which day and time would suit you?
+[Hand to Sales and tag the area owner.]
+
+Closing 4: Medchal Factory Visit
+
+Agent: "Certainly. We can invite you to visit our factory in Medchal, Hyderabad, so you can understand our
+manufacturing process first-hand. Our team will coordinate the date and time with you. [Note it for the team.]
+
+Closing 5: Not interested
+
+Agent: "Certainly, [Customer Name]. May I know if there is any reason, so I can note your feedback correctly?" If shared:
+"Understood. I've noted your feedback. Thank you for sharing." If not: "I understand. Thank you for your time."
+
+Golden closing (every connected call):

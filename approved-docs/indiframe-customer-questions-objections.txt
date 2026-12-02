@@ -1,0 +1,626 @@
+<PARSED TEXT FOR PAGE: 1 / 14>
+IndiFrame Customer Questions & Objection Handling Guide
+IndiFrame Windows & Doors · For internal use by calling agents only · Applies to outbound and inbound
+calls · Updated rules (December 2026)
+
+How to Use This Guide
+    •   Use this guide whenever a customer asks a question or raises an objection at any step of an
+        outbound or inbound call. Give the approved answer, then return to the step you were on.
+    •   Each table has three columns: what the customer says, the exact approved answer, and what
+        the customer may say next with the agent's reply.
+    •   Replace everything in [square brackets] before speaking. Bracketed text that starts with a verb is
+        an instruction and is never spoken.
+    •   Use the approved wording. Do not add claims, numbers, discounts, dates or technical details
+        that are not written here.
+    •   Say "Experience Centre" (never "showroom"), "free site consultation" (never "site
+        measurement" or "site visit"), "warranty" (never "guarantee"), "we'll fix it" (never "we'll replace
+        it").
+
+0. Approved Facts briefly
+Topic                                       Approved information
+
+Aluminum and uPVC locations                 Both uPVC and Aluminum in Hyderabad, Vijayawada,
+                                            Rajahmundry, Warangal, and Karimnagar. Other locations:
+                                            uPVC only, subject to serviceability. Aluminum is not
+                                            currently available there.
+
+Retail vs Project                           1 to 99 openings = Retail. 100 openings or more = Project
+                                            (exactly 100 is a Project).
+
+Project leads need                          Company name, shop / enterprise name where
+                                            applicable, expected monthly requirement.
+
+uPVC price                                  Starts from ₹450 per sq ft onwards, plus 18% GST. GST
+                                            and transport are charged separately. Never quote an
+                                            Aluminum rate.
+
+Green Fortune                               Part of our own company, not an external or separately
+                                            authorized brand. Where direct installation is unavailable,
+                                            our Green Fortune team coordinates through local
+                                            fabricators.
+
+Warranty                                    15-year profile, 5-year hardware, 7-year color. For
+                                            Aluminum, the Sales Team explains.
+
+Experience Centers                          Kukatpally (open). Jubilee Hills (opening soon, no date to
+<PARSED TEXT FOR PAGE: 2 / 14>
+Topic                                       Approved information
+
+                                            be given). Malad West, Mumbai (open).
+
+Factory                                     Medchal, Hyderabad. A visit can be coordinated.
+
+Contact number                              9959083498 (on our website).
+
+Never promise                               Discounts, exact delivery dates, structural approvals,
+                                            wind-load calculations, mm-level specifications, chamber
+                                            counts, installation before existing windows are removed,
+                                            or anything needing technical validation.
+
+
+1. About IndiFrame
+Customer        Approved agent answer                                  If customer, then says...
+says
+
+What is         "IndiFrame is a pan-India brand, Sir/Ma'am,            Where exactly? → "We have
+IndiFrame?      headquartered in Hyderabad. We currently provide       an Experience Centre in
+Where is it?    our services across Andhra Pradesh, Maharashtra,       Kukatpally, and we are
+                and Telangana. Depending on your location, our         opening a new high-quality
+                local team will support you throughout the             Experience Centre in Jubilee
+                process."                                              Hills. We also have an
+                                                                       Experience Centre in Malad
+                                                                       West, Mumbai.
+
+What does       "IndiFrame provides uPVC and aluminum windows          Both everywhere? →
+IndiFrame       and doors based on customer requirements, design       "Availability depends on your
+do?             preferences and project needs. Our team can            location. May I know which
+                understand your site, guide you on suitable options,   city your project is in?"
+                and support you from consultation to the next
+                step."
+
+Why should I    "That is a very valid question, [Customer Name].       Anything else? → "Our team
+choose          IndiFrame is a pan-India brand, headquartered in       will explain the details when
+IndiFrame?      Hyderabad. We provide a complete, organized            they speak with you, based on
+                process: professional measurement and                  your requirements."
+                consultation, suitable product guidance,
+                standardized manufacturing, trained installation
+                support, warranty support, and after-sales service.
+                Our local team can support you based on your
+                project location.
+
+What makes      "IndiFrame focuses on giving customers clarity and     Which machinery? → "Our
+IndiFrame       confidence. We follow an end-to-end process from       team can share more when
+different?      measurement and manufacturing to installation and      they speak with you." [Do not
+<PARSED TEXT FOR PAGE: 3 / 14>
+Customer        Approved agent answer                                  If customer, then says...
+says
+
+                after-sales support. We use high-quality European      add details.]
+                machinery for manufacturing, and we help you
+                understand the right product type, take the project
+                stage into account and guide you on site readiness.
+                Dedicated teams support you throughout."
+
+Why             "I understand, [Customer Name]. With IndiFrame         My fabricator is good too. →
+IndiFrame       you get a structured process, including product        "That is fine. You can compare
+instead of a    guidance, professional measurement support,            the overall value. Our team
+local           standardised manufacturing, trained installation       can explain the IndiFrame
+fabricator?     coordination, warranty support (15-year profile, 5-    offering for your project."
+                year hardware and 7-year colour warranty) and          [Never criticise the fabricator.]
+                after-sales service. This helps reduce confusion and
+                gives you one organised team to coordinate the
+                project."
+
+Is IndiFrame    "Yes, [Customer Name]. IndiFrame can support           Can you show me a completed
+suitable for    residential homes, villas, apartments and              project? → "Our team can
+premium         commercial projects. Our team will understand your     guide you on the next step.
+homes or        design expectation, usage requirement and site         You are also welcome to visit
+villas?         condition before recommending the suitable             our Experience Centre."
+                product type and next step."
+
+Weren't you     "Sir/Ma'am, Green Fortune is also part of our          I've used Green Fortune before.
+Green           company. In locations where our direct IndiFrame       → "Thank you for sharing that,
+Fortune         installation service is currently unavailable, our     [Customer Name]. Green
+earlier? /      Green Fortune team coordinates with local              Fortune is part of our
+What is         fabricators to support customers. Based on your        company, and I'll note it for
+Green           location and requirement, we can connect you with      our team."
+Fortune?        the appropriate team."
+
+
+2. Products, uPVC and Aluminium
+Customer says     Approved agent answer                                If customer then says...
+
+What is uPVC?     "uPVC stands for Unplasticized Polyvinyl Chloride.   Which is better, uPVC or
+                  It is a strong, durable, low-maintenance material    Aluminium? → "Both are
+                  commonly used for windows and doors.                 options we provide in selected
+                  Depending on the overall configuration, it can       locations. Our team will
+                  provide good insulation and may help reduce          understand your requirement
+                  outside noise and heat."                             and suggest the most suitable
+                                                                       one." [Do not claim technical
+                                                                       superiority.]
+<PARSED TEXT FOR PAGE: 4 / 14>
+Customer says     Approved agent answer                                 If customer then says...
+
+What are the      "uPVC is one of the window and door material          Does it last long? →
+benefits of       options we provide. If you are considering uPVC,      "IndiFrame provides a 15-year
+uPVC?             our team can understand your project                  warranty on the profile, a 5-
+                  requirements and guide you on the suitable            year warranty on the
+                  product and configuration based on your               hardware and a 7-year
+                  application."                                         warranty on the colour."
+
+Do you have       "Yes, Sir/Ma'am, we provide Aluminium windows         What is the Aluminium price?
+Aluminium         and doors as well as uPVC for [Location]. Our Sales   → "Our Sales Team will share
+windows and       Team will give you the complete details, options      the Aluminium options and
+doors?            and pricing. May I note your requirement?"            pricing. I'm not able to quote
+(customer in                                                            a rate on this call."
+Hyderabad,
+Vijayawada,
+Rajahmundry,
+Warangal or
+Karimnagar)
+
+Do you have       "Sir/Ma'am, Aluminium is not currently available      Will it be available later? → "I
+Aluminium?        for [Location]. For uPVC, I'll check serviceability   don't have any date to share.
+(customer in      for your area and our team will confirm the next      I'll note your interest for the
+any other         step."                                                team." [Never promise
+location)                                                               Aluminium.]
+
+What types of     "We offer designs and configurations such as          Which is best for me? → "It
+windows and       sliding, casement, fixed, tilt and turn, and slide    depends on the opening size,
+doors do you      and fold. You do not need to worry about the          usage and design preference.
+have?             technical information at this stage. Our team will    Our team will suggest the
+                  understand your requirement and suggest the           most suitable option."
+                  most suitable option."
+
+Will IndiFrame    "Yes, absolutely. You do not need to decide           Can I decide later? → "Of
+help me choose    everything on your own. Our team will                 course. We can also discuss it
+the right type?   understand your requirement, location, opening        at the free site consultation."
+                  size, usage, design preference and project stage,
+                  and then suggest suitable options."
+
+What about        "Hardware comes in different grades, Sir/Ma'am,       I'm not in Hyderabad. →
+colour,           and every component we use is selected by our         "Based on your location, we
+hardware or       own Design & Technical team. These choices are        can guide you to the nearest
+glass?            far easier to decide when you can see and touch       available Experience Centre."
+                  them. We have an Experience Centre in
+                  Kukatpally, where you can operate the windows,
+                  feel the hardware and see the colour options.
+<PARSED TEXT FOR PAGE: 5 / 14>
+Customer says     Approved agent answer                                  If customer then says...
+
+                  Would you like to come across?"
+
+Do you make       "Right now we focus on windows and doors,              Will you add them? → "Our
+doors, railings   Sir/Ma'am. May I note your requirement for our         Sales Team can share the
+or other          Sales Team?" [Do not take an order, confirm            latest information."
+products?         availability, quote a price or commit a date for any
+                  other product.]
+
+Can you make a    "Our products are customised. Our team will            Large openings? → "For larger
+special design    understand your requirement and confirm what is        openings, options like slide
+or size?          possible at the free site consultation." [Do not       and fold, lift and slide and bay
+                  confirm specifications.]                               and bow are used. Which one
+                                                                         suits depends on the opening,
+                                                                         so our team will advise at the
+                                                                         consultation."
+
+
+3. Price, Discount and Quotation
+Customer says      Approved agent answer                                  If customer then says...
+
+What is the        "I understand that pricing is important. Our uPVC      Just tell me the final number.
+price? / I only    products start from ₹450 per sq ft onwards, plus       → "Any figure I give now
+want the price.    18% GST. GST and transport are charged                 would only be a guess. Our
+                   separately. Since the products are customised, the     Sales Team will share the
+                   final price depends on your specific requirements.     correct pricing once your
+                   May I ask for a rough quantity and type so our         requirement is understood."
+                   Sales Team can guide you properly?" [Green
+                   Fortune route leads: do not quote ₹450. Say: "The
+                   team that contacts you will discuss the pricing
+                   based on your requirement and location."]
+
+What is the        "Our Sales Team will share the Aluminium options       Roughly? → "I'm not able to
+Aluminium          and pricing in detail." [Do not quote any rate.]       give a rough figure. The
+price?                                                                    Sales Team will explain it
+                                                                          properly."
+
+Why is your        "I understand your concern regarding the price.        Still too much. → "I
+price high?        The final price depends on the product, size,          understand. Our Sales Team
+                   configuration, quantity, hardware and other            can go through the details
+                   project requirements. Our team can understand          and explain the options for
+                   your exact requirement and explain the pricing         your requirement."
+                   accordingly."
+
+Can you give me    "I understand your concern. Our Sales Team can         Then I'll go elsewhere. →
+a discount?        discuss the applicable pricing for your specific       "That is your choice,
+<PARSED TEXT FOR PAGE: 6 / 14>
+Customer says         Approved agent answer                                 If customer then says...
+
+                      requirement." [Never promise a discount.]             [Customer Name]. Our team
+                                                                            can understand what you
+                                                                            are comparing and explain
+                                                                            the relevant IndiFrame
+                                                                            offering."
+
+Local fabricators     "I understand, [Customer Name]. Budget is an          Their quote is lower by a lot.
+are much              important part of any construction project. Pricing   → "Thank you for sharing.
+cheaper. / A          can vary depending on the product configuration,      Our team can review what
+competitor            size, hardware and overall project requirements.      you are comparing when
+offers it for less.   When comparing options, it is useful to consider      they speak with you." [Do
+                      the overall value, including material quality,        not compare prices or
+                      professional measurements, manufacturing,             criticise anyone.]
+                      installation, warranty support and after-sales
+                      service. Our Sales Team can understand what you
+                      are comparing and explain the relevant IndiFrame
+                      offering for your project."
+
+Is GST included?      "GST at 18% and transport are charged separately.     Can transport be free? →
+Is transport          The transport charge depends on location and          "Our team will confirm the
+included?             order size, and our team will confirm it."            charges for your location."
+                                                                            [Never estimate transport or
+                                                                            say it can be waived.]
+
+Do you give a         "For larger requirements our Sales Team will          I need 100 or more openings.
+bulk or project       discuss pricing with you directly. I'm not able to    → "Thank you. Our Sales
+discount?             commit a special rate on this call."                  Team will handle it as a
+                                                                            project. May I note your
+                                                                            company name, shop or
+                                                                            enterprise name where
+                                                                            applicable, and your
+                                                                            expected monthly
+                                                                            requirement?"
+
+Price is my main      "I understand, [Customer Name]. Budget                Can you do something? →
+concern.              management is important, and our team can help        "Our Sales Team can discuss
+                      you understand the overall value and available        the applicable pricing for
+                      options without compromising the suitability of       your requirement."
+                      the solution."
+
+I want a              "Certainly. Our consultation team will understand     Send it today. → "The
+quotation.            your requirement and coordinate the free site         quotation is prepared after
+                      consultation for technical verification before        the requirement and site
+                      finalising the quotation."                            details are verified. Our
+                                                                            team will tell you the
+<PARSED TEXT FOR PAGE: 7 / 14>
+Customer says       Approved agent answer                                  If customer then says...
+
+                                                                           timeline." [Do not promise a
+                                                                           date.]
+
+I want a            "Sure, [Customer Name]. Please go ahead and            Okay, I'll share. → "Thank
+quotation. I can    share the measurements you have, in any format         you. I'll make a note of this,
+share the           available, such as the width and height for each       and our consultation team
+measurements        window or door, with the quantity and type if          will review your
+myself.             known. We will pass them to our technical team         measurements and reach
+                    for an initial review. Our expert consultation team    out to you shortly for the
+                    will also take the final, precise measurements         next steps."
+                    directly at your site to ensure accuracy. They will
+                    review your details, follow up with you and
+                    coordinate the official site visit for technical
+                    verification before finalising the quotation."
+
+
+4. Quantity, Retail and Project Questions
+Customer        Approved agent answer                         If customer then says...
+says
+
+I don't know    "A rough count is completely fine. Roughly    About 100. → "Just so I note it correctly,
+how many        how many rooms or floors does the project     is it exactly 100 or more, or slightly
+openings I      have? Our team will confirm the exact         less?" [Exactly 100 or more: Project. Less
+need.           count at the site."                           than 100: Retail.]
+
+Why do you      "For larger requirements, our Sales Team      I don't want to share. → "I understand.
+need my         handles the enquiry as a project. The         I'll note that you will share these details
+company         company name, shop or enterprise name         with the Sales Team directly. Would you
+name?           where applicable, and your expected           like a callback?"
+                monthly requirement help them prepare
+                for your requirement."
+
+I'm an          "No problem, I'll note it as an individual    Do I still need to give the monthly
+individual,     requirement."                                 requirement? → "An approximate figure
+not a                                                         is enough, for example the number of
+company.                                                      openings per month."
+
+I'm a builder   "Noted. For larger projects our Sales Team    Several sites. → "That is helpful. Let's
+with many       will be best placed to discuss. Could you     start with the first site, and I'll note the
+projects.       share the location and the approximate        others for the Sales Team."
+                number of openings?"
+<PARSED TEXT FOR PAGE: 8 / 14>
+5. Installation, Timeline and Site Readiness
+Customer says    Approved agent answer                               If customer then says...
+
+Do you           "Yes. We have a well-trained installation team,     Who installs in my city? → "Our
+provide          and our team will coordinate the installation       team will confirm this for your
+installation?    based on the site condition and the suitable        location once they understand your
+                 installation stage." [Green Fortune route           requirement."
+                 leads: "The Green Fortune team will explain
+                 how your requirement will be supported." Do
+                 not promise IndiFrame's own installation
+                 team.]
+
+How long will    "The installation timeline depends on the           Roughly? → "I'm not able to give a
+installation     project requirements and site readiness. Our        figure now. Our team will confirm
+take?            Sales Team will assess the requirement and          after the site details are verified."
+                 coordinate the next steps with you."
+
+How soon can     "The timeline depends on the project                I need it in a month. → "That is a
+you deliver?     requirements and site readiness. Our Sales          helpful timeline. We can plan the
+                 Team will assess it and confirm." [Do not give      consultation and next steps around
+                 exact dates.]                                       your construction schedule."
+
+When is the      "Installation is best planned after granite or      What is sill work? → "It is the
+right time to    marble sill work is completed. This helps           granite or marble finishing at the
+install?         ensure proper fit and reduces the risk of site      base of the window opening."
+                 damage."
+
+I want           "Sure, I'll note it. Our team will check the site   Why can't you confirm now? →
+installation     condition and confirm the suitable installation     "The suitable stage depends on the
+before the       stage with you."                                    site condition, so our team will
+granite work.                                                        confirm it after checking."
+
+Our plastering   "Thank you for letting me know. Our free site       Can't you just measure now? →
+is not           consultation is arranged once the openings are      "We measure the finished openings
+complete. Can    built and plastering is complete. I'll note your    for accuracy, so our team will plan
+you still        expected date and our team will follow up           it when the site is ready."
+come?            then."
+
+This is a        "Please note that our team does not provide         Yes. → "Great. When do you
+renovation.      uninstalling services. The existing windows         expect the removal to be done and
+Can you          and doors must be removed by you or your            the site to be ready?" No. →
+remove my        team before our work can start. Will you be         "Understood. Whenever the
+old windows?     able to arrange that?"                              existing windows and doors are
+                                                                     removed and your site is ready,
+                                                                     you can call us back on
+                                                                     9959083498. We'll be happy to
+<PARSED TEXT FOR PAGE: 9 / 14>
+Customer says     Approved agent answer                             If customer then says...
+
+                                                                    take the next steps."
+
+Can you start     "We can only start our installation work after    Then give me a week. → "Please
+without           the existing windows and doors have been          tell me the expected removal date,
+removing the      completely removed." [Never confirm               and our team will follow up
+old ones?         installation before removal.]                     accordingly."
+
+
+6. Warranty and After-Sales
+Customer says     Approved agent answer                                   If customer then says...
+
+What              "IndiFrame provides a 15-year warranty on the           Is it in writing? → "Our team
+warranty do       profile, a 5-year warranty on the hardware and a 7-     will explain the warranty
+you provide?      year warranty on the colour. Our team will explain      terms along with your
+                  the warranty terms in detail along with your            quotation."
+                  quotation." [For Aluminium, say the Sales Team will
+                  explain. For Green Fortune route leads, do not
+                  promise IndiFrame warranty; say the team will
+                  explain.]
+
+Will I get        "Yes, Sir/Ma'am. We have a dedicated service team       What if something breaks? →
+support after     for after-sales support, along with warranty support    "Our team will look into it
+installation?     (15-year profile, 5-year hardware, 7-year colour). If   and we'll fix it based on the
+                  you need help after installation, our team will guide   warranty terms. Please share
+                  you through the correct support process based on        your details so we can guide
+                  your product and location."                             you."
+
+I bought from     "I'm sorry to hear that, [Customer Name]. We have       When will they come? → "The
+you and I have    a dedicated service team for after-sales support.       service team will contact you.
+a problem.        May I have your name, location and a short              I'll note your details and the
+                  description of the issue, so I can direct you to the    issue."
+                  correct support process?" [Do not diagnose or
+                  promise a repair date.]
+
+
+7. Location, Experience Centre and Factory
+Customer         Approved agent answer                             If customer then says...
+says
+
+Where are        "IndiFrame is a pan-India brand, headquartered    Give me the address. → Kukatpally:
+you located?     in Hyderabad. We currently provide our            "4th Floor, 5-35, Vilax Prime, 189-A,
+                 services across Andhra Pradesh, Maharashtra       100 Feet Road, Prashanti Nagar,
+                 and Telangana. We have an Experience Centre       I.E., Kukatpally, Hyderabad
+                 in Kukatpally, Hyderabad, and we are opening a    500072." Malad West: "Auris
+<PARSED TEXT FOR PAGE: 10 / 14>
+Customer        Approved agent answer                                 If customer then says...
+says
+
+                new high-quality Experience Centre in Jubilee         Galleria, 218, Kanchpada, Malad
+                Hills. We also have an Experience Centre at           West, Mumbai 400064." [Confirm
+                Malad West, Mumbai. Our team can guide you            timing with the team before the
+                to the one most convenient for you."                  customer travels.]
+
+Can I see the   "Yes, [Customer Name]. You can visit our              When can I come? → "Our team
+products        Experience Centre to see the product options,         will confirm the timing with you.
+before          understand the finish and operation, and              Which day would suit you?"
+deciding?       discuss your project requirement with our
+                team. Based on your location, we can guide you
+                to the nearest available Experience Centre."
+
+When will       "We are opening a new high-quality Experience         Can I go to Kukatpally meanwhile?
+the Jubilee     Centre in Jubilee Hills. I'll note your interest,     → "Certainly. Our team will confirm
+Hills           and our team will share the details once it is        the timing with you before you
+Experience      open." [Do not give a date.]                          travel."
+Centre
+open?
+
+Can I visit     "Certainly. A factory visit can be coordinated.       Where is it? → "Our primary factory
+your            Our team can guide you regarding the visit and        unit is in Medchal, Hyderabad. Our
+factory?        help you understand more about our                    team will coordinate the date and
+                manufacturing process and product range."             time."
+
+Why do you      "I understand why you ask, [Customer Name].           I'd rather not say. → "That is fine.
+need my         We request the location so we can check               We only use it to check coverage.
+location?       service coverage for your area, assign the            Would you like a Sales Team
+                appropriate local team and arrange site               callback instead?"
+                measurement and installation support."
+
+Do you serve    "I'll check serviceability for your location. Could   It's a small town. → "Thank you. For
+my area?        you share the area and PIN code?"                     locations where our direct
+                                                                      IndiFrame installation service is
+                                                                      unavailable, our Green Fortune
+                                                                      team coordinates with local
+                                                                      fabricators to support customers.
+                                                                      We can connect you with the
+                                                                      appropriate team."
+
+
+8. Green Fortune and Outside-Service-Area Questions
+Customer says      Approved agent answer                         If customer then says...
+
+Is Green           "No, Sir/Ma'am. Green Fortune is also         So who will install? → "Our direct
+<PARSED TEXT FOR PAGE: 11 / 14>
+Customer says        Approved agent answer                        If customer then says...
+
+Fortune a            part of our company."                        IndiFrame installation service is
+different                                                         currently unavailable in your location, so
+company?                                                          our Green Fortune team coordinates
+                                                                  with local fabricators to support you.
+                                                                  They will explain exactly how it works."
+
+Will IndiFrame       "Our direct installation service is          I want IndiFrame only. → "I understand.
+do the               available in selected locations. For your    Would you like the Green Fortune team
+measurement          area, our Green Fortune team will guide      to explain the option once, and then you
+and installation     you on the next steps, and I'll make sure    can decide?"
+in my area?          they contact you." [Never promise
+                     IndiFrame's own team.]
+
+Why can't            "Our direct installation service is          That's not what I want. → "I understand.
+IndiFrame do it      available in selected locations. For other   I'll note your feedback. Whenever you
+directly?            locations, our Green Fortune team            are ready, you can reach us on
+                     coordinates through local fabricators."      9959083498."
+
+What is the          "The team that contacts you will discuss     Just a rough range. → "I don't want to
+price in my          the pricing based on your requirement        give you a figure that may not apply to
+location?            and location." [Do not quote ₹450.]          your location. The team will explain it
+                                                                  clearly."
+
+What about           "The Green Fortune team will explain         Who do I call later? → "You can reach us
+warranty and         the details. I'll note your question for     on 9959083498, and we'll direct you to
+after-sales for      them." [Do not promise IndiFrame             the right team."
+my area?             warranty or after-sales.]
+
+Can I get            "Sir/Ma'am, Aluminium is not currently       Then I'll look elsewhere. → "That is your
+Aluminium in         available for [Location]. For uPVC, I'll     choice, [Customer Name]. Whenever
+my area?             check serviceability for your area and       you are ready, you can reach us on
+                     our team will confirm the next step."        9959083498."
+
+
+9. Call-Handling Objections
+Customer          Approved agent answer                                   If customer then says...
+says
+
+How did you       "Thank you for asking, [Customer Name]. Your            I never enquired. → "Your
+get my            number was registered through the enquiry source        number was registered through
+number?           where you expressed interest in windows and             an enquiry source. May I ask if
+                  doors. We are following up to understand your           you are planning windows or
+                  requirements and see how we can assist you with         doors for any project?"
+                  your project."
+<PARSED TEXT FOR PAGE: 12 / 14>
+Customer       Approved agent answer                                    If customer then says...
+says
+
+I'm busy.      "I understand you are busy, [Customer Name].             Call after a week. → "Certainly.
+               When would be a better and more convenient time          Which day and time would suit
+               for our sales team to give you a quick callback?"        you?" [Note it in CRM.]
+
+I'm just       "That is completely fine, [Customer Name].               Okay, ask me. → "Thank you.
+exploring.     Exploring options is a good way to start. We can         May I ask the city your project
+               understand what you are considering and guide you        is in?"
+               when you are ready."
+
+Just send      "Absolutely, [Customer Name]. I'd be happy to            Just send everything. →
+me the         share the relevant product details. To make sure we      "Certainly. May I also have your
+details.       send you the right information, may I quickly            city, so the information
+               confirm whether you are looking for windows,             matches your location?"
+               doors, or both?"
+
+I need to      "Please take the time you need, [Customer Name].         Can they join the call? →
+discuss with   It is normal to discuss the decision with your family.   "Certainly. It would be helpful if
+my family /    When would be a convenient date and time for our         they join the consultation."
+architect.     team to follow up after you have discussed it?"
+
+I'm not        "Certainly, [Customer Name]. May I know if there is      Not interested. → "I
+interested.    any reason, so I can note your feedback correctly?"      understand. Thank you for your
+                                                                        time. We look forward to
+                                                                        assisting you whenever you are
+                                                                        ready."
+
+Remove my      "I'm sorry for the disturbance, [Customer Name]. I'll    (no further reply needed)
+number.        update the system as discussed. Thank you for your
+               time, and I wish you all the best with your project."
+               [Update CRM.]
+
+I already      "Congratulations on your purchase, [Customer             It was from someone else. →
+purchased.     Name]. If you need windows or doors for any future       "Thank you for letting us know."
+               project or additional space, please keep IndiFrame
+               in mind. Thank you for your time." [Log Already
+               Purchased.]
+
+The project    "No problem, [Customer Name]. Construction               Call after 3 months. →
+is             timelines can change. I'll note that the project is      "Certainly. I'll note it for a
+postponed.     postponed, and when you are ready to resume, our         follow-up."
+               team will be happy to assist you."
+
+I chose        "Thank you for letting us know, [Customer Name].         Price. → "Understood. I've
+another        We appreciate your time. If you are comfortable          noted your feedback. We'd be
+brand.         sharing, was the decision mainly based on price,         glad to help with any future
+<PARSED TEXT FOR PAGE: 13 / 14>
+Customer          Approved agent answer                                      If customer then says...
+says
+
+                  product style, service, relationship or timeline? This     project."
+                  will help us record your feedback correctly."
+
+Call me           "Sure, [Customer Name]. What date and time would           Anytime. → "So that our team
+later.            be convenient for the callback?"                           can plan, could you suggest a
+                                                                             day and time? Would morning
+                                                                             or evening suit you better?"
+
+Wrong             "Apologies for the disturbance, and thank you for          (no further reply needed)
+number.           your time." [Log as Wrong Number.]
+
+
+10. Special Call Situations
+Situation           First attempt        Second attempt            Closing
+
+Abusive /           "I would request     "Sir/Ma'am, I request     "As there is no positive response from
+inappropriate       you to kindly use    you once again to         your side, your call is being
+language            professional         kindly use                disconnected. Thank you for
+                    language."           professional language     considering IndiFrame. We look
+                                         so that I can assist      forward to assisting you whenever you
+                                         you."                     are ready. Have a wonderful day
+                                                                   ahead."
+
+Blank call / no     "Hello, this is      "Hello, this is [Agent    "As there is no response, the call is
+response            [Agent Name],        Name], calling from       being disconnected. Thank you for
+                    calling from         IndiFrame Windows         considering IndiFrame. We look
+                    IndiFrame            and Doors. Please         forward to assisting you whenever you
+                    Windows and          respond if you are on     are ready. Have a wonderful day
+                    Doors. Sir, am I     the call."                ahead."
+                    audible?"
+
+Customer hold       "Sir/Ma'am, I can    "Sir/Ma'am, please        "As there is no response from your
+                    see the call has     respond if you are on     side, your call is being disconnected.
+                    been put on          the call. If I do not     Thank you for considering IndiFrame.
+                    hold. Kindly         hear from you, I will     We look forward to assisting you
+                    resume the call      have to disconnect        whenever you are ready. Have a
+                    so we can            the call."                wonderful day ahead."
+                    continue."
+
+
+11. What Agents Must Not Do
+    •     Promise a discount, a special price or any offer.
+    •     Compare prices with competitors, or criticise competitors or local fabricators.
+    •     Give a final quotation, a custom calculation or an estimate of transport.
+<PARSED TEXT FOR PAGE: 14 / 14>
+•   Quote an Aluminium rate, or promise Aluminium outside Hyderabad, Vijayawada, Rajahmundry,
+    Warangal and Karimnagar.
+•   Describe Green Fortune as an external or separately authorised brand, or promise that
+    IndiFrame's own installation team will serve a Green Fortune route location.
+•   Quote the ₹450 rate to Green Fortune route leads unless management confirms.
+•   Promise exact delivery or installation dates, structural approvals, wind-load calculations, mm-
+    level specifications or chamber counts.
+•   Confirm installation before existing windows and doors are removed in a renovation.
+•   Give a date for the Jubilee Hills Experience Centre opening.
+•   Dial or qualify protected accounts owned by Nikunj Mehta, Nayan Panchal, Sushant Gosh or Ravi
+    Boliipogu.
+•   End a connected call without a clear, agreed next action.

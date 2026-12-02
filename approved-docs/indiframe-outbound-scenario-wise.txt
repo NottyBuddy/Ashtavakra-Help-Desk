@@ -1,0 +1,999 @@
+<PARSED TEXT FOR PAGE: 1 / 13>
+IndiFrame Windows & Doors: Outbound End-to-End Call Script
+
+1. Approved rules used in every scenario
+1.1 Fixed call sequence (never skip, merge or reorder): 1 Opening, 2 Permission, 3 Project Location, 4 Project Type, 5
+Requirement, 6 Construction Stage, 7 Timeline, 8 Price Information, 9 Further Probing, 10 Further Assistance, 11 Closing.
+
+1.2 Before dialing: Do not dial protected accounts owned by Nikunj Mehta, Nayan Panchal, Sushant Gosh or Ravi
+Boliipogu. Check again if a commercial lead is identified during the call.
+
+1.3 Product availability by location
+
+    •   Hyderabad, Vijayawada, Rajahmundry, Warangal, Karimnagar: uPVC available, Aluminum available.
+    •   All other locations: uPVC available, subject to serviceability. Aluminum is not currently available. Never promise
+        Aluminum outside the five locations.
+    •   Aluminum, even in the five locations: details, pricing, specifications and timelines come only from the Sales
+        Team. Agents give none of these.
+
+1.4 Retail or Project: 1 to 99 openings = Retail. 100 or more openings = Project (exactly 100 is a Project). For every
+Project lead also captures: (1) company name, (2) shop / enterprise name, wherever applicable, (3) expected monthly
+requirement.
+
+1.5 Price rule: For uPVC quote only: Starts from ₹450 per sq ft onwards plus applicable GST. No custom calculations,
+single-window estimates, discounts, or special prices. No price, specification or timeline for Aluminum. No exact delivery
+dates, mm-level specifications, chamber counts or wind-load calculations; the technical site audit team handles these.
+
+1.6 Green Fortune: Green Fortune is part of our own company. It is not an external or separately authorized brand. In
+locations where Indi Frame's direct installation service is unavailable, our Green Fortune team coordinates through local
+fabricators, who help provide service there. Never promise that Indi Frame's own installation team will serve those
+locations. Approved customer response:
+
+Agent: Sir/Madam, Green Fortune is also part of our company. In locations where our direct IndiFrame installation
+service is currently unavailable, our Green Fortune team coordinates with local fabricators to support customers. Based
+on your location and requirements, we can connect you with the appropriate team.
+
+For these leads, log C7 (ROUTE TO B2F). Do not quote ₹450 unless management confirms; the partner team explains
+pricing. Do not promise IndiFrame measurement, installation, warranty or after-sales support on partner leads.
+
+1.7 Lead stage and routing: C0 = new lead. C1 = future lead (foundation, slab, brickwork, structural, granite work or
+plastering incomplete): set a follow-up on the projected readiness date. C2 = active lead (plastering complete, openings
+ready): post contact details in the Daily Leads WhatsApp group, tag the designated Regional Sales Owner, and offer a
+free site consultation or Experience Centre visit. C7 = routed to Green Fortune team (B2F). Follow the CRM retry
+cadence for unanswered calls.
+
+1.8 Always: Sound like a helpful consultant, not a questionnaire. Do not criticize competitors or local fabricators. Do not
+promise discounts. Installation is best planned after granite or marble sill work. Every connected call end with an agreed
+next action and, where applicable, the team, date and time.
+
+1.9 Visits: Hyderabad: say, we have an Experience Centre in Kukatpally, and we are opening a new high-quality
+Experience Centre in Jubilee Hills. Offer only Kukatpally for visits until Jubilee Hills opens. Mumbai: Experience Centre in
+Malad West. Factory: Medchal, Hyderabad. Visits can be coordinated.
+
+2. Scenario A: Digital Ad Lead
+Context: Fresh enquiries from Meta, Google, the website, WhatsApp, or another digital channel. The lead stage starts at
+C0. Make the first call immediately on assignment.
+
+Step 1: Opening
+Agent: Good morning/afternoon/evening], Sir/Madam. I am [Agent Name], calling from IndiFrame Windows and Doors,
+a premium brand in high-quality uPVC and Aluminum windows and doors. We received your enquiry regarding windows
+and doors on [Facebook / Instagram / Google / WhatsApp / Website]. Am I speaking with Mr./Ms. [Customer Name]?
+
+    •   Customer: Yes, speaking. Agent: Thank you, Customer Name.
+    •   Customer: No, someone else. Agent: May I speak with Mr./Ms. [Customer Name]? [If unavailable:] When would
+        be a good time to reach them? [Note date and time in CRM.]
+    •   Customer: Yes, who is this? Agent: This is [Agent Name] from IndiFrame Windows and Doors, about the
+        windows and doors enquiry made on [Source].
+
+Step 2: Permission
+Agent: Is this a good time for a quick conversation? It will take only a few minutes.
+
+    •   Customer: Yes, go ahead. Agent: Thank you. [Go to Step 3.]
+    •   Customer: I am busy / not a good time. Agent: I understand you are busy, [Customer Name]. When would be a
+        better time for our team to call you back? [Note the date and time in CRM.]
+    •   Customer: I did not enquire / who are you? Agent: Your number was registered through the enquiry source
+        where interest in windows and doors was shown. May I ask if you are planning windows or doors for any
+        project?
+    •   Customer: Wrong number. Agent: Apologies for the disturbance and thank you for your time. [Log as a Wrong
+        Number. End call.]
+    •   Customer: Not interested. Agent: Certainly, [Customer Name]. May I know if there is any reason, so I can note
+        your feedback correctly? [Note reason. Use the closing in Step 11.]
+<PARSED TEXT FOR PAGE: 2 / 13>
+    •   Customer: Remove my number. Agent: I am sorry for the disturbance, [Customer Name]. I will update the
+        system as discussed. [Update CRM. End call.]
+    •   Customer: Please send details on WhatsApp. Agent: Certainly. To share the right details, may I ask two quick
+        questions first? [Go to Step 3.]
+
+Step 3: Project Location
+Agent: Which specific city and area or locality is your construction site located in?
+
+    •   Customers give Hyderabad, Vijayawada, Rajahmundry, Warangal, or Karimnagar. Agent: Thank you. We
+        provide both uPVC and Aluminum windows and doors in [City]. [Note area and PIN code.]
+    •   Customer gives another location where service is available. Agent: Thank you. In [Location], uPVC windows and
+        doors are available. Aluminum is not currently available in [Location]. [Check serviceability by area and PIN code
+        in CRM.]
+    •   Customer gives a location where direct installation is unavailable. Agent: Sir/Madam, Green Fortune is also
+        part of our company. In locations where our direct IndiFrame installation service is currently unavailable, our
+        Green Fortune team coordinates with local fabricators to support customers. Based on your location and
+        requirements, we can connect you with the appropriate team. Is that okay with you? [If yes: log C7 and continue
+        Steps 4 to 11 on this call. If not,
+        Agent: I understand. Would you like our Sales Team to call you to explain the options?
+    •   Customers give only the city. Agent: Could you please share the area or locality, or the PIN code, so I can
+        confirm service coverage?
+    •   Customer is unsure of the area name. Agent: No problem. A nearby landmark or the PIN code is enough.
+    •   Customer does not want to share the location. Agent: I understand why you ask. We need the location only to
+        check service coverage and to assign the right team. [If still refused, note it and offer a Sales Team callback.]
+    •   Customers have more than one site. Agent: Noted. Let us start with the first site, and I will note the others for
+        our team. [Create one note per site.]
+    •   Customer asks: Is Aluminum available at my location? Never promise Aluminum outside the five locations.]
+
+Step 4: Project Type
+Agent: Is this project for your personal residential home or for commercial property?
+
+    •   Customer: Residential / villa / apartment. Agent: Thank you, noted.
+    •   Customer: Commercial (shop, office and so on). Agent: Noted, thank you. [Confirm the lead is not a protected
+        account.]
+    •   Customer: Builder / bulk project. Agent: Noted. For larger projects our Sales Team is best placed to discuss. I
+        will take a few details first.
+    •   Customer: Both / not sure. Agent: No problem. Is it mainly for living or for business use? [Log accordingly.]
+
+Agent: Is this a new construction or a renovation?
+
+    •   Customer: New construction. Agent: Great. [Go to Step 5.]
+    •   Customer: Not sure / upcoming. Agent: No problem. Has the work already started, or is it yet to begin? [Note
+        it.]
+    •   Customer: Renovation. [Follow the renovation rule below. Do not confirm installation before existing windows
+        and doors are removed. IndiFrame does not provide uninstallation.]
+
+Agent: Since this is a renovation project, I would like to confirm one important point. The existing windows and doors
+will need to be removed before our work starts. Will you be able to get them removed before we begin?
+
+    •   Customer: Yes.
+        Agent: Great. Approximately when do you expect the existing windows and doors to be removed and the site to
+        be ready for our installation work? [Note the date.] Thank you. What would be a convenient date and time for
+        our team to follow up and coordinate the next steps? Perfect, I have noted the site-readiness date and your
+        follow-up time.
+    •   Customer: I need to decide.
+        Agent: Understood. Please note that our team does not provide uninstalling services. We can start only after the
+        existing windows and doors are completely removed by your team. What would be a convenient date and time
+        for us to follow up?
+    •   Customer: No.
+        Agent: Understood. Whenever the existing windows and doors have been removed and your site is ready, you
+        can call us back on 9959083498, the number on our website. We will be happy to take the next steps with you.
+        [Log and go to Step 11.]
+
+Step 5: Requirement
+Agent: Are you looking for windows, doors, or both?
+
+    •   Customer: Windows / Doors / Both. Agent: Noted, [windows / doors / both].
+    •   Customer: Just checking / not sure. Agent: No problem at all. May I ask what stage your project is at, so I can
+        guide you properly?
+    •   Customer: Not looking right now. Agent: Understood. When do you expect to need windows and doors? I will
+        note it so our team can follow up then.
+
+Agent: Approximately how many window and door openings do you need in total? A rough count is completely fine.
+
+    •   Customer gives 1 to 99. Agent: Thank you, I have noted [Number] openings. [Classify as Retail.]
+    •   Customers give 100 or more, including exactly 100. Agent: Thank you, I have noted [Number] openings.
+        [Classify as a Project. Ask the three questions below.]
+<PARSED TEXT FOR PAGE: 3 / 13>
+    •   The customer does not know. Agent: A rough count is fine. Roughly how many rooms or floors does the project
+        have? Our team will confirm the exact count on the site. [Do not classify until a count is known.]
+    •   Customers ask only for the price. Agent: [Go to Step 8 and return to this question.]
+
+For a Project lead:
+
+Agent: Since this is a larger requirement, may I have your company name? Agent: [Where applicable] What is the name
+of your shop or enterprise? Agent: What is your expected monthly requirement, in number of openings?
+
+    •   Customer gives a total for the project but no monthly figure. Agent: Thank you. Approximately how many
+        openings would you need each month? [Record both figures.]
+    •   Customer does not want to share company details. Agent: I understand. These details help our Sales Team
+        prepare for the discussion. Could I note them now, or would you prefer to share them with the Sales Team?
+        [Record the reply. The details remain mandatory for Project leads.]
+
+Agent: Would you like uPVC or Aluminum, or would you like our team to guide you?
+
+    •   Customer: UPVC. Agent: Noted, uPVC.
+    •   Customer: Aluminum, site in one of the five locations. Agent: Noted. Our Sales Team will give you the complete
+        Aluminum details and options. [Give no price, specifications or timelines.]
+    •   Customer: Aluminum, site elsewhere. Agent: Aluminum is not currently available in [Location]. uPVC is
+        available, subject to serviceability. May I note your UPVC requirement? [Do not promise Aluminum.]
+    •   Customer: Not sure. Agent: No problem. Our team will guide you on a suitable option.
+
+Agent: Do you have any style in mind, such as sliding, casement, fixed, tilt and turn, or slide and fold?
+
+    •   Customer names a style. Agent: Noted. Our team will confirm whether it suits your openings.
+    •   Customer: No idea / which is best? Agent: You do not need to decide now. It depends on the opening size,
+        usage, and design preference, and our team will suggest the most suitable option. [Claim no technical benefits.]
+
+Step 6: Construction Stage
+Agent: What stage is the site currently in: foundation, brickwork, plastering or finishing?
+
+    •   Customer: Foundation / slab / brickwork / structural. Agent: Thank you. Since it is an early stage, I will note this
+        as a future requirement. [Mark C1.] When do you expect plastering to be completed?
+    •   Customer: Plastering in progress. Agent: Noted. [Mark C1.] When do you expect plastering to be completed?
+        [Set a follow-up date.]
+    •   Customer: Plastering completed / finishing. Agent: Great. Have internal and external plastering been completed
+        around all window openings? [If yes: Mark C2. If no: Mark C1 and set a follow-up.]
+    •   Customer: Windows has already installed. Agent: Congratulations on your progress. If you need windows or
+        doors for any future project, please keep IndiFrame in mind. [Log as Already Purchased.
+    •   Customer: Not sure. Agent: No problem. Are the walls plastered yet? [If still unclear, offer a site consultation.]
+
+Step 7: Timeline
+Agent: Approximately when are you planning to finalize or install the windows and doors?
+
+    •   Customer: Immediately. Agent: Great. Since you need this now, we can arrange the next step with the relevant
+        team after site readiness and technical confirmation. [Promise no delivery date.]
+    •   Customer: Within 1 month. Agent: That is a helpful timeline. We can plan the consultation and next steps
+        around your construction schedule.
+    •   Customer: 1 to 3 months. Agent: That gives us a comfortable window to plan the consultation, designs,
+        measurements and next steps.
+    •   Customer: 3 to 6 months or more. Agent: That is helpful. We can keep in touch and follow up closer to your
+        installation timeline.
+    •   Customer: Not decided. Agent: No problem. When would you like our team to check back with you?
+    •   Customer: How soon can you deliver? Agent: The timeline depends on the project requirements and site
+        readiness. Our Sales Team will assess it and confirm. [Give no exact dates.]
+
+Agent: As a planning point, installation is best done after the granite or marble sill work is completed. Has that work
+been completed yet?
+
+    •   Customer: Yes. Agent: Good, noted. That helps with planning.
+    •   Customer: Not yet. Agent: No problem. We recommend planning installation after the sill work, and our team
+        will guide you at the right time.
+    •   Customer: What is Sill work? Agent: It is the granite or marble finishing at the base of the window opening.
+        Installing after it helps ensure proper fit and reduces the risk of site damage.
+    •   Customer: I want it installed before the granite or marble work. Agent: Sure, I will note it. Our Sales Team will
+        check the site condition and confirm the suitable installation stage with you.
+
+Step 8: Price Information
+Agent: Just so you have a basic idea, our uPVC windows and doors start from ₹450 per sq ft onwards plus applicable
+GST. Since every product is customized, the final price depends on the size, configuration, and project requirements, and
+our team will explain it properly.
+
+    •   Customer asks for Aluminum price. Agent: Our Sales Team will share the complete Aluminum details and
+        pricing with you. [Quote nothing for Aluminum.]
+    •   Customer: Project lead (100 or more). Agent: Our starting rate for uPVC is ₹450 per sq ft onwards plus
+        applicable GST. For a larger requirement, our Sales Team will discuss the project quotation with you. [No volume
+        discount or special price.]
+<PARSED TEXT FOR PAGE: 4 / 13>
+    •   Customer: Give me the exact price / total for my house. Agent: Two houses with the same number of windows
+        can differ in price, depending on size and type. I can tell you where our range starts, and for the exact figure our
+        team can do a free site consultation and give a proper quotation.
+    •   Customer: Can you give me a discount? Agent: I understand. Our Sales Team will discuss applicable pricing for
+        your requirements. [Promise no discount.]
+    •   Customer: Your price is high / competitor is cheaper. Agent: I understand your concern. The final price depends
+        on the product, size, configuration, hardware, and project requirements. Our Sales Team can understand what
+        you are comparing and explain the IndiFrame offering for your project.
+    •   Customer: What does the rate include? Agent: The starting rate covers the standard specification (white color,
+        clear glass, 60 series), installation by our own team, and after-sales service. GST and transport are charged
+        separately. [Do not estimate transport.]
+    •   Customer: Color, glass, hardware, mesh, payment terms or EMI? Agent: I will have our Sales Team connect
+        with you. They will take you through all of that properly.
+
+Step 9: Further Probing
+Agent: Are you managing the build directly, or working with an architect, contractor or interior designer?
+
+    •   Customer: I decide myself. Agent: Thank you. Then we can take the next step directly with you.
+    •   Customer: Architect / contractor / designer / family involved. Agent: It would be helpful if they could join the
+        consultation. Could they join the call or the site visit? [Note the stakeholder type. Ask for their number if
+        offered.]
+    •   Customer: I need to discuss it first. Agent: Please take the time you need. When would be a convenient date
+        and time for us to follow up?
+    •   Customer: Builder or someone else decides. Agent: Could you share a convenient time, or their contact, so our
+        team can speak with them as well?
+
+Agent: Is there anything specific you are looking for, such as a design, color or a particular concern about windows and
+doors?
+
+    •   Customer names a preference or concern. Agent: Noted. I will pass this to our team so they can address it. [Do
+        not give technical claims beyond approved material.]
+    •   Customer: Nothing specific. Agent: That is fine. Our team will guide you.
+
+Agent: Have you received any other quotations or are you comparing other options?
+
+    •   Customer: Yes. Agent: That is helpful. Our team can walk you through what to compare, such as hardware,
+        installation, warranty and service. [Do not criticize competitors.]
+    •   Customer: No. Agent: Noted, thank you.
+
+Step 10: Further Assistance
+Agent: Is there anything else you would like to know about IndiFrame, or any questions I can help with?
+
+    •   Why Should I Buy Product from IndiFrame? Agent: IndiFrame is a pan-India brand headquartered in Hyderabad.
+        We follow an end-to-end process: professional measurement, manufacturing, installation and after-sales
+        service.
+    •   Do you provide installation? Agent: Yes. We have a well-trained installation team, and the installation is
+        coordinated based on the site condition and the suitable installation stage. [For partner leads, see 1.6.]
+    •   Do you provide after-sales service? Agent: Yes, we have a dedicated service team for after-sales support.
+    •   What is the warranty? Agent: For uPVC, 15 years on the profile and 5 years operational warranty on the
+        hardware. On color, solid grey and solid black carry 7 years, solid white 15 years and laminated finish 20 years.
+        Our Sales Team will explain the exact terms for your selection. [Give no warranty detail for Aluminum or partner
+        leads.]
+    •   Where are you located? Agent: IndiFrame is headquartered in Hyderabad. We provide our services across
+        Andhra Pradesh, Maharashtra, and Telangana. We have an Experience Centre in Kukatpally, and we are opening
+        a new high-quality Experience Centre in Jubilee Hills. In Mumbai, we have an Experience Centre in Malad West.
+    •   Can I see products / visit the factory? Agent: Certainly. You can visit our Experience Centre, and a visit to our
+        Medchal factory can also be coordinated.
+    •   What is UPVC? Agent: uPVC stands for Unplasticized Polyvinyl Chloride. It is a strong, durable, low-maintenance
+        material commonly used for windows and doors. [Add no unapproved technical benefits.]
+    •   No further questions. Agent: Thank you. Let me confirm the next step.
+
+Step 11: Closing
+Agent: Thank you, Customer Name. That gives me a clear understanding of your requirements. Just to confirm, you are
+looking for [Quantity and Type] windows and [Quantity and Type] doors for your [Residential/Commercial]
+[Retail/Project] in [Location], in [uPVC / Aluminum / both, as applicable]. Is that correct?
+
+Agent: What would be convenient as the next step: a Sales Team callback, a free Site Consultation, a visit to our
+Experience Centre, or a callback later and time?
+
+    •   Customer: Sales callback now. Agent: Sure. You can expect a call from our Sales Team within the next one hour.
+    •   Customer: Site consultation. Agent: Certainly. We provide free site consultation. What date and time would suit
+        you? [Mark C2 only if plastering is complete and openings are ready; post to the Daily Leads WhatsApp group
+        and tag the Regional Sales Owner.]
+    •   Customer: Visit the Experience Centre. Agent: Wonderful. Which date and time would suit you? [Offer
+        Kukatpally for Hyderabad. Mumbai: Malad West.]
+    •   Customer: Factory visit. Agent: Certainly. Which date and time would suit you for the Medchal factory visit?
+    •   Customer: Green Fortune team follow-up (C7 lead). Agent: Certainly. Our Green Fortune team will contact you.
+        Which date and time suit you? [Promise no IndiFrame installation.]
+<PARSED TEXT FOR PAGE: 5 / 13>
+    •   Customer: Call me later. Agent: Sure. What date and time would be convenient?
+    •   Customer: Anytime. Agent: So that our team can plan, could you suggest a day and time? Would morning or
+        evening suit you better?
+    •   Customer: Will tell you later. Agent: No problem. Shall our team call you on [Day] to confirm the time? [Always
+        fix a follow-up. Never end vaguely.]
+    •   Customer: Not interested. Agent: Certainly, [Customer Name]. May I know if there is any reason, so I can note
+        your feedback correctly? [Customer shares: Understood, I have noted your feedback. Customer declines: I
+        understand. Thank you for your time.]
+
+Agent: Perfect. I have noted [Date] at [Time]. Just to reconfirm: [Requirement], [Location], next step [Action] with
+[Team] on [Date] at [Time]. Have I understood that correctly?
+
+Customer: Yes, that is correct.
+
+Agent: Thank you for considering IndiFrame. We look forward to assisting you with your project. Have a wonderful day
+ahead.
+
+Special call situations for Scenario A
+Abusive or inappropriate language
+
+    •   1st attempt, Agent: I would request you to kindly use professional language.
+    •   2nd attempt, Agent: I would request you to kindly use professional language.
+    •   Closing, Agent: As there is no positive response from your side, your call is being disconnected. Thank you for
+        considering IndiFrame. We look forward to assisting you whenever you are ready. Have a wonderful day ahead.
+
+Blank call or no response
+
+    •   1st attempt, Agent: Hello, this is [Agent Name], calling from IndiFrame Windows and Doors. Sir, am I audible?
+    •   2nd attempt, Agent: Hello, this is [Agent Name], calling from IndiFrame Windows and Doors. Please respond if
+        you are on the call.
+    •   Closing, Agent: As there is no response, the call is being disconnected. Thank you for considering IndiFrame. We
+        look forward to assisting you whenever you are ready. Have a wonderful day ahead.
+
+Customer puts the call on hold
+
+    •   1st attempt, Agent: Sir/Madam, I can see the call has been put on hold. Kindly resume the call so we can
+        continue.
+    •   2nd attempt, Agent: Sir/Madam, please respond if you are on the call. If I do not hear from you, I will have to
+        disconnect the call.
+    •   Closing, Agent: As there is no response from your side, your call is being disconnected. Thank you for considering
+        IndiFrame. We look forward to assisting you whenever you are ready. Have a wonderful day ahead.
+
+Call not answered or forwarded to voicemail
+
+    •   Agent: Hello, this is [Agent Name] calling from IndiFrame Windows and Doors regarding your enquiry on
+        [Source]. Please call us back at your convenience. Thank you.
+
+3. Scenario B: Field Spotted Lead
+Context: lead collected by the field team from an active construction site, site visit or walk-by interaction. The lead stage
+starts at C0. If the field officer's details are missing, collect them in the steps below.
+
+Step 1: Opening
+Agent: Good morning/afternoon/evening]. I am [Agent Name], calling on behalf of IndiFrame Windows and Doors, a
+premium brand in high-quality uPVC and Aluminum windows and doors. Am I speaking with Mr./Ms. [Customer Name]?
+Our field officer Mr./Ms. [Field Officer Name] recently noted your construction work at [Location].
+
+    •   Customer: Yes, speaking. Agent: Thank you, Customer Name.
+    •   Customer: No, someone else. Agent: May I speak with Mr./Ms. [Customer Name]? [If unavailable:] When would
+        be a good time to reach them? [Note date and time in CRM.]
+    •   Customer: Yes, who is this? Agent: This is [Agent Name] from IndiFrame Windows and Doors. Our field officer
+        noted your site at [Location], so I am calling about your window and door requirements.
+    •   Customer: How did you get my number? Agent: Our field officer noted your contact details while visiting the
+        construction work at [Location].
+    •   Customer: It is not my site. Agent: Thank you for letting me know. Could you tell me who is handling the
+        construction, so our team can reach the right person?
+
+Step 2: Permission
+Agent: Since your site is under construction, is this a good time to ask a few quick questions about your window and
+door requirements?
+
+    •   Customer: Yes, go ahead. Agent: Thank you. [Go to Step 3.]
+    •   Customer: I am busy / not having a good time. Agent: I understand you are busy, [Customer Name]. When
+        would be a better time for our team to call you back? [Note the date and time in CRM.]
+    •   Customer: I did not ask anyone to call / who are you? Agent: Our field officer visited your site and noted that
+        work was in progress. May I ask if you are planning windows or doors for this project?
+    •   Customer: Wrong number. Agent: Apologies for the disturbance and thank you for your time. [Log as a Wrong
+        Number. End call.]
+    •   Customer: Not interested. Agent: Certainly, [Customer Name]. May I know if there is any reason, so I can note
+        your feedback correctly? [Note reason. Use the closing in Step 11.]
+<PARSED TEXT FOR PAGE: 6 / 13>
+    •   Customer: Remove my number. Agent: I am sorry for the disturbance, [Customer Name]. I will update the
+        system as discussed. [Update CRM. End call.]
+
+Step 3: Project Location
+Agent: Our field officer noted the site at [Location]. Is that correct? Could you tell me the city and the area or locality of
+the site?
+
+    •   Customers confirm Hyderabad, Vijayawada, Rajahmundry, Warangal, or Karimnagar. Agent: Thank you. We
+        provide both uPVC and Aluminum windows and doors in [City]. [Note area and PIN code.]
+    •   Customer confirms another location where service is available. Agent: Thank you. In [Location], uPVC windows
+        and doors are available. Aluminum is not currently available in [Location]. [Check serviceability by area and PIN
+        code in CRM.]
+    •   Customer gives a location where direct installation is unavailable. Agent: Sir/Madam, Green Fortune is also
+        part of our company. In locations where our direct IndiFrame installation service is currently unavailable, our
+        Green Fortune team coordinates with local fabricators to support customers. Based on your location and
+        requirements, we can connect you with the appropriate team. Is that okay with you? [If yes: log C7 and continue
+        Steps 4 to 11 on this call. If not, Agent: I understand. Would you like our Sales Team to call you to explain the
+        options? Then go to Step 11.]
+    •   Customer: The location is different. Agent: Thank you for letting me know. What is the correct city and area?
+        [Update CRM and apply the branches above.]
+    •   Customers give only the city. Agent: Could you please share the area or the PIN code, so I can confirm service
+        coverage?
+    •   Customer is unsure of the area name. Agent: No problem. A nearby landmark or the PIN code is enough.
+    •   Customer does not want to share the location. Agent: I understand why you ask. We need it only to check
+        service coverage and to assign the right team. [If still refused, note it and offer a Sales Team callback.]
+    •   Customer asks: Is Aluminum available at my location? Agent: Never promise Aluminum outside the five
+        locations.]
+
+Step 4: Project Type
+Agent: Is this project for your personal residential home or for commercial property?
+
+    •   Customer: Residential / villa / apartment. Agent: Thank you, noted.
+    •   Customer: Commercial (shop, office and so on). Agent: Noted, thank you. [Confirm the lead is not a protected
+        account.]
+    •   Customer: Builder / bulk project. Agent: Noted. For larger projects our Sales Team is best placed to discuss. I
+        will take a few details first.
+    •   Customer: Both / not sure. Agent: No problem. Is it mainly for living or for business use? [Log accordingly.]
+
+Agent: Our field officer saw that the work is underway. Is this a new construction or a renovation?
+
+    •   Customer: New construction. Agent: Great. [Go to Step 5.]
+    •   Customer: Not sure. Agent: No problem. Has the work already started, or is it yet to begin? [Note it.]
+    •   Customer: Renovation. [Follow the renovation rule below. Do not confirm installation before existing windows
+        and doors are removed. IndiFrame does not provide uninstallation.]
+
+Agent: Since this is a renovation project, I would like to confirm one important point. The existing windows and doors
+will need to be removed before our work starts. Will you be able to get them removed before we begin?
+
+    •   Customer: Yes. Agent: Great. Approximately when do you expect the existing windows and doors to be removed
+        and the site to be ready for our installation work? [Note the date.] Thank you. What would be a convenient date
+        and time for our team to follow up and coordinate the next steps? Perfect, I have noted the site-readiness date
+        and your follow-up time.
+    •   Customer: I need to decide. Agent: Understood. Please note that our team does not provide uninstalling
+        services. We can start only after the existing windows and doors are completely removed by your team. What
+        would be a convenient date and time for us to follow up?
+    •   Customer: No. Agent: Understood. Whenever the existing windows and doors have been removed and your site
+        is ready, you can call us back on 9959083498, the number on our website. We will be happy to take the next
+        steps with you. [Log and go to Step 11.]
+
+Step 5: Requirement
+Agent: Our field officer noted [windows / doors / both] and about [Quantity] openings. Is that still, correct? [If field
+details are not available: Are you looking for windows, doors or both, and roughly how many openings?]
+
+    •   Customer: Yes, correct. Agent: Thank you. I have noted [Quantity and Type].
+    •   Customer: It has changed. Agent: Thank you for letting me know. What is the updated quantity and type?
+        [Update CRM.]
+    •   Customer: Partly correct. Agent: Which part has changed? [Update CRM.]
+    •   Customer does not know the count. Agent: A rough count is fine. Roughly how many rooms or floors does the
+        project have? Our team will confirm the exact count at the site. [Do not classify until a count is known.]
+    •   Customer: Just checking / not sure. Agent: No problem at all. Let me ask a few simple questions to guide you
+        properly.
+    •   Customers ask only for the price. Agent: [Go to Step 8 and return to this step.]
+
+Classify by the confirmed count:
+
+    •   1 to 99 openings. Agent: Thank you, I have noted [Number] openings. [Classify as Retail.]
+    •   100 or more openings, including exactly 100. Agent: Thank you, I have noted [Number] openings. [Classify as a
+        Project. Ask the three questions below.]
+<PARSED TEXT FOR PAGE: 7 / 13>
+For a Project lead:
+
+Agent: Since this is a larger requirement, may I have your company name? Agent: [Where applicable] What is the name
+of your shop or enterprise? Agent: What is your expected monthly requirement, in number of openings?
+
+    •   Customer gives a project total but no monthly figure. Agent: Thank you. Approximately how many openings
+        would you need each month? [Record both figures.]
+    •   Customer does not want to share company details. Agent: I understand. These details help our Sales Team
+        prepare for the discussion. Could I note them now, or would you prefer to share them with the Sales Team?
+        [Record the reply. The details remain mandatory for Project leads.]
+
+Agent: Would you like uPVC or Aluminum, or would you like our team to guide you?
+
+    •   Customer: UPVC. Agent: Noted, uPVC.
+    •   Customer: Aluminum, site in one of the five locations. Agent: Noted. Our Sales Team will give you the complete
+        Aluminum details and options. [Give no price, specifications or timelines.]
+    •   Customer: Aluminum, site elsewhere. Agent: Aluminum is not currently available in [Location]. uPVC is
+        available, subject to serviceability. May I note your UPVC requirement? [Do not promise Aluminum.]
+    •   Customer: Not sure. Agent: No problem. Our team will guide you on a suitable option.
+
+Agent: Do you have a style in mind, such as sliding, casement, fixed, tilt and turn, or slide and fold?
+
+    •   Customer names a style. Agent: Noted. Our team will confirm whether it suits your openings.
+    •   Customer: No idea / which is best? Agent: You do not need to decide now. It depends on the opening size,
+        usage, and design preference, and our team will suggest the most suitable option. [Claim no technical benefits.]
+
+Step 6: Construction Stage
+Agent: When our field officer visited, the site was at [Stage noted]. Which stage is it now: foundation, brickwork,
+plastering or finishing?
+
+    •   Customer: Foundation / slab / brickwork / structural. Agent: Thank you. Since it is an early stage, I will note this
+        as a future requirement. [Mark C1.] When do you expect plastering to be completed?
+    •   Customer: Plastering in progress. Agent: Noted. [Mark C1.] When do you expect plastering to be completed?
+        [Set a follow-up date.]
+    •   Customer: Plastering completed / finishing. Agent: Great. Have internal and external plastering been completed
+        around all window openings? [If yes: Mark C2. If no: Mark C1 and set a follow-up.]
+    •   Customer: Windows has already installed. Agent: Congratulations on your progress. If you need windows or
+        doors for any future project, please keep IndiFrame in mind. [Log as Already Purchased. Go to Step 11.]
+    •   Customer: Work has stopped / delayed. Agent: No worries, construction delays happen. I will note it. When
+        would be a suitable date for our team to check back? [Log as paused. Set a follow-up.]
+    •   Customer: Not sure. Agent: No problem. Are the walls plastered yet? [If still unclear, offer a site consultation.]
+
+Step 7: Timeline
+Agent: Approximately when are you planning to finalize or install the windows and doors?
+
+    •   Customer: Immediately. Agent: Great. Since you need this now, we can arrange the next step with the relevant
+        team after site readiness and technical confirmation. [Promise no delivery date.]
+    •   Customer: Within 1 month. Agent: That is a helpful timeline. We can plan the consultation and next steps
+        around your construction schedule.
+    •   Customer: 1 to 3 months. Agent: That gives us a comfortable window to plan the consultation, designs,
+        measurements and next steps.
+    •   Customer: 3 to 6 months or more. Agent: That is helpful. We can keep in touch and follow up closer to your
+        installation timeline.
+    •   Customer: Not decided. Agent: No problem. When would you like our team to check back with you?
+    •   Customer: How soon can you deliver? Agent: The timeline depends on the project requirements and site
+        readiness. Our Sales Team will assess it and confirm. [Give no exact dates.]
+
+Agent: As a planning point, installation is best done after the granite or marble sill work is completed. Has that work
+been completed yet?
+
+    •   Customer: Yes. Agent: Good, noted. That helps with planning.
+    •   Customer: Not yet. Agent: No problem. We recommend planning installation after the sill work, and our team
+        will guide you at the right time.
+    •   Customer: What is sill work? Agent: It is the granite or marble finishing at the base of the window opening.
+        Installing after it helps ensure proper fit and reduces the risk of site damage.
+    •   Customer: I want it installed before the granite or marble work. Agent: Sure, I will note it. Our Sales Team will
+        check the site condition and confirm the suitable installation stage with you.
+
+Step 8: Price Information
+Agent: Just so you have a basic idea, our uPVC windows and doors start from ₹450 per sq ft onwards plus applicable
+GST. Since every product is customized, the final price depends on the size, configuration, and project requirements, and
+our team will explain it properly.
+
+    •   Customer asks for Aluminum price. Agent: Our Sales Team will share the complete Aluminum details and
+        pricing with you. [Quote nothing for Aluminum.]
+    •   Customer: Project lead (100 or more). Agent: Our starting rate for uPVC is ₹450 per sq ft onwards plus
+        applicable GST. For a larger requirement, our Sales Team will discuss the project quotation with you. [No volume
+        discount or special price.]
+<PARSED TEXT FOR PAGE: 8 / 13>
+    •   Customer: Give me the exact price / total. Agent: Two sites with the same number of windows can differ in
+        price, depending on sizes and type. I can tell you where our range starts, and for the exact figure our team can
+        do a free site consultation and give a proper quotation.
+    •   Customer: Can you give me a discount? Agent: I understand. Our Sales Team will discuss applicable pricing for
+        your requirements. [Promise no discount.]
+    •   Customer: Your price is high / the local fabricator is cheaper. Agent: I understand your concern. The final price
+        depends on the product, size, configuration, hardware, and project requirements. Our Sales Team can
+        understand what you are comparing and explain the IndiFrame offering for your project. [Do not criticize
+        fabricators.]
+    •   Customer: What does the rate include? Agent: The starting rate covers the standard specification (white color,
+        clear glass, 60 series), installation by our own team, and after-sales service. GST and transport are charged
+        separately. [Do not estimate transport.]
+    •   Customer: Color, glass, hardware, mesh, payment terms or EMI? Agent: I will have our Sales Team connect
+        with you. They will take you through all of that properly.
+    •   Partner (C7) lead asks for the price. Agent: The team will discuss pricing based on your requirements. [Do not
+        quote ₹450 unless management confirms.]
+
+Step 9: Further Probing
+Agent: Are you managing the build directly, or working with an architect, contractor or interior designer?
+
+    •   Customer: I decide myself. Agent: Thank you. Then we can take the next step directly with you.
+    •   Customer: Architect / contractor / designer / family involved. Agent: It would be helpful if they could join the
+        consultation. Could they join the call or the site visit? [Note the stakeholder type. Ask for their number if
+        offered.]
+    •   Customer: I need to discuss it first. Agent: Please take the time you need. When would be a convenient date
+        and time for us to follow up?
+    •   Customer: The builder or someone else decides. Agent: Could you share a convenient time, or their contact, so
+        our team can speak with them as well?
+
+Agent: Is there anything specific you are looking for, such as a design, color or a particular concern about windows and
+doors?
+
+    •   Customer names a preference or concern. Agent: Noted. I will pass this to our team so they can address it. [Give
+        no technical claims beyond approved material.]
+    •   Customer: Nothing specific. Agent: That is fine. Our team will guide you.
+
+Agent: Have you already spoken to any other company or fabricator for this site?
+
+    •   Customer: Yes. Agent: That is helpful. Our team can walk you through what to compare, such as hardware,
+        installation, warranty and service. [Do not criticize competitors or fabricators.]
+    •   Customer: Not yet. Agent: Noted, thank you.
+
+Step 10: Further Assistance
+Agent: Is there anything else you would like to know about IndiFrame, or any questions I can help with?
+
+    •   Why should I buy Product from IndiFrame? Agent: IndiFrame is a pan-India brand headquartered in Hyderabad.
+        We follow an end-to-end process: professional measurement, manufacturing, installation and after-sales
+        service.
+    •   Do you provide installation? Agent: Yes. We have a well-trained installation team, and the installation is
+        coordinated based on the site condition and the suitable installation stage.
+    •   Do you provide after-sales service? Agent: Yes, we have a dedicated service team for after-sales support.
+    •   What is the warranty? Agent: For uPVC, 15 years on the profile and 5 years operational warranty on the
+        hardware. On color, solid grey and solid black carry 7 years, solid white 15 years and laminated finish 20 years.
+        Our Sales Team will explain the exact terms for your selection. [Give no warranty detail for Aluminum or partner
+        leads.]
+    •   Where are you located? Agent: IndiFrame is headquartered in Hyderabad. We provide our services across
+        Andhra Pradesh, Maharashtra, and Telangana. We have an Experience Centre in Kukatpally, and we are opening
+        a new high-quality Experience Centre in Jubilee Hills. In Mumbai, we have an Experience Centre in Malad West.
+    •   Can I see products / visit the factory? Agent: Certainly. You can visit our Experience Centre, and a visit to our
+        Medchal factory can also be coordinated.
+    •   What is UPVC? Agent: uPVC stands for Unplasticized Polyvinyl Chloride. It is a strong, durable, low-maintenance
+        material commonly used for windows and doors. [Add no unapproved technical benefits.]
+    •   No further questions. Agent: Thank you. Let me confirm the next step.
+
+Step 11: Closing
+Agent: Thank you, Customer Name. That gives me a clear understanding of your requirements. Just to confirm, you are
+looking for [Quantity and Type] windows and [Quantity and Type] doors for your [Residential/Commercial]
+[Retail/Project] at [Location], in [uPVC / Aluminum / both, as applicable]. Is that correct?
+
+Agent: What would be convenient as the next step: a Sales Team callback, a free Site Consultation, a visit to our
+Experience Centre, or a callback later and time?
+
+    •   Customer: Sales callback now. Agent: Sure. You can expect a call from our Sales Team within the next one hour.
+    •   Customer: Site consultation. Agent: Certainly. We provide free site consultation, so our team can see the site
+        and guide you. What date and time would suit you? [Mark C2 only if plastering is complete and openings are
+        ready; post to the Daily Leads WhatsApp group and tag the Regional Sales Owner.]
+    •   Customer: Visit the Experience Centre. Agent: Wonderful. Which date and time would suit you? [Offer
+        Kukatpally for Hyderabad. Mumbai: Malad West.]
+<PARSED TEXT FOR PAGE: 9 / 13>
+    •   Customer: Factory visit. Agent: Certainly. Which date and time would suit you for the Medchal factory visit?
+    •   Customer: Green Fortune team follow-up (C7 lead). Agent: Certainly. Our Green Fortune team will contact you.
+        Which date and time suit you? [Promise no IndiFrame installation.]
+    •   Customer: Call me later. Agent: Sure. What date and time would be convenient?
+    •   Customer: Anytime. Agent: So that our team can plan, could you suggest a day and time? Would morning or
+        evening suit you better?
+    •   Customer: Will tell you later. Agent: No problem. Shall our team call you on [Day] to confirm the time? [Always
+        fix a follow-up. Never end vaguely.]
+    •   Customer: Not interested. Agent: Certainly, [Customer Name]. May I know if there is any reason, so I can note
+        your feedback correctly? [Customer shares: Understood, I have noted your feedback. Customer declines: I
+        understand. Thank you for your time.]
+
+Agent: Perfect. I have noted [Date] at [Time]. Just to reconfirm: [Requirement], [Location], next step [Action] with
+[Team] on [Date] at [Time]. Have I understood that correctly?
+
+Customer: Yes, that is correct.
+
+Agent: Thank you for considering IndiFrame. We look forward to assisting you with your project. Have a wonderful day
+ahead.
+
+Special call situations for Scenario B
+Abusive or inappropriate language
+
+    •   1st attempt, Agent: I would request you to kindly use professional language.
+    •   2nd attempt, Agent: I would request you to kindly use professional language.
+    •   Closing, Agent: As there is no positive response from your side, your call is being disconnected. Thank you for
+        considering IndiFrame. We look forward to assisting you whenever you are ready. Have a wonderful day ahead.
+
+Blank call or no response
+
+    •   1st attempt, Agent: Hello, this is [Agent Name], calling from IndiFrame Windows and Doors. Sir, am I audible?
+    •   2nd attempt, Agent: Hello, this is [Agent Name], calling from IndiFrame Windows and Doors. Please respond if
+        you are on the call.
+    •   Closing, Agent: As there is no response, the call is being disconnected. Thank you for considering IndiFrame. We
+        look forward to assisting you whenever you are ready. Have a wonderful day ahead.
+
+Customer puts the call on hold
+
+    •   1st attempt, Agent: Sir/Madam, I can see the call has been put on hold. Kindly resume the call so we can
+        continue.
+    •   2nd attempt, Agent: Sir/Madam, please respond if you are on the call. If I do not hear from you, I will have to
+        disconnect the call.
+    •   Closing, Agent: As there is no response from your side, your call is being disconnected. Thank you for considering
+        IndiFrame. We look forward to assisting you whenever you are ready. Have a wonderful day ahead.
+
+Call not answered or forwarded to voicemail
+
+    •   Agent: Hello, this is [Agent Name] calling from IndiFrame Windows and Doors regarding your construction site at
+        [Location]. Please call us back at your convenience. Thank you.
+
+4. Scenario C: Expo / Event Lead
+
+Step 1: Opening
+Agent: Good morning/afternoon/evening]. I am [Agent Name], calling on behalf of IndiFrame Windows and Doors, a
+premium brand in high-quality uPVC and Aluminum windows and doors. Am I speaking with Mr./Ms. [Customer Name]?
+We noted that you visited our display at [Event Name], held on [Event Date] at [Event Location].
+
+    •   Customer: Yes, speaking. Agent: Thank you, Customer Name. It was nice to have you at our display.
+    •   Customer: No, someone else. Agent: May I speak with Mr./Ms. [Customer Name]? [If unavailable:] When would
+        be a good time to reach them? [Note date and time in CRM.]
+    •   Customer: Yes, who is this? Agent: This is [Agent Name] from IndiFrame Windows and Doors. You visited our
+        display at [Event Name], so I am calling about your window and door requirements.
+    •   Customer: I do not remember the event. Agent: No problem. Our team met visitors at [Event Name] on [Event
+        Date], and your details were noted there. May I ask if you are planning windows or doors for any project?
+
+Step 2: Permission
+Agent: Since you explored our products at the event, I would like to understand your window and door requirements so
+we can assist you properly. May I ask you a few quick questions?
+
+    •   Customer: Yes, go ahead. Agent: Thank you. [Go to Step 3.]
+    •   Customer: I am busy / not a good time. Agent: I understand you are busy, [Customer Name]. When would be a
+        better time for our team to call you back? [Note the date and time in CRM.]
+    •   Customer: I only went to look around. Agent: That is perfectly fine. May I ask if you are planning windows or
+        doors for any project, now or in the future?
+    •   Customer: Wrong number. Agent: Apologies for the disturbance and thank you for your time. [Log as a Wrong
+        Number. End call.]
+    •   Customer: Not interested. Agent: Certainly, [Customer Name]. May I know if there is any reason, so I can note
+        your feedback correctly? [Note reason.
+<PARSED TEXT FOR PAGE: 10 / 13>
+    •   Customer: Remove my number. Agent: I am sorry for the disturbance, [Customer Name]. I will update the
+        system as discussed. [Update CRM. End call.]
+
+Step 3: Project Location
+Agent: Which specific city and area or locality is your construction site located in?
+
+    •   Customers give Hyderabad, Vijayawada, Rajahmundry, Warangal, or Karimnagar. Agent: Thank you. We
+        provide both uPVC and Aluminum windows and doors in [City]. [Note area and PIN code.]
+    •   Customer gives another location where service is available. Agent: Thank you. In [Location], uPVC windows and
+        doors are available.
+    •   Customer gives a location where direct installation is unavailable. Agent: Thank you for confirming. Indi
+        Frame's direct installation team is not currently operating in this area. However, our team coordinates with local
+        fabricators to explain the available local support. They are using the Same Green Fortune Profile which we use.
+        Would you be comfortable if I arrange a call from the Green Fortune team to review your requirements? [If yes:
+        log C7
+    •   Customers give only the city. Agent: Could you please share the area or the PIN code, so I can confirm service
+        coverage?
+    •   Customer is unsure of the area name. Agent: No problem. A nearby landmark or the PIN code is enough.
+    •   Customer does not have a site yet. Agent: No problem. In which city are you planning the project? [Note the
+        city and apply the branches above.]
+    •   Customer does not want to share the location. Agent: I understand why you ask. We need it only to check
+        service coverage and to assign the right team. [If still refused, note it and offer a Sales Team callback.]
+    •   Customer asks: Is Aluminum available at my location? Agent: Never promise Aluminum outside the five
+        locations.]
+
+Step 4: Project Type
+Agent: Is this project for your personal residential home or for commercial property?
+
+    •   Customer: Residential / villa / apartment. Agent: Thank you, noted.
+    •   Customer: Commercial (shop, office and so on). Agent: Noted, thank you. [Confirm the lead is not a protected
+        account.]
+    •   Customer: Builder / bulk project. Agent: Noted. For larger projects our Sales Team is best placed to discuss. I
+        will take a few details first.
+    •   Customer: Both / not sure. Agent: No problem. Is it mainly for living or for business use? [Log accordingly.]
+
+Agent: Is this a new construction or a renovation?
+
+    •   Customer: New construction. Agent: Great. [Go to Step 5.]
+    •   Customer: Not sure / upcoming. Agent: No problem. Has the work already started, or is it yet to begin? [Note
+        it.]
+    •   Customer: Renovation. [Follow the renovation rule below. Do not confirm installation before existing windows
+        and doors are removed. IndiFrame does not provide uninstallation.]
+
+Agent: Since this is a renovation project, I would like to confirm one important point. The existing windows and doors
+will need to be removed before our work starts. Will you be able to get them removed before we begin?
+
+    •   Customer: Yes. Agent: Great. Approximately when do you expect the existing windows and doors to be removed
+        and the site to be ready for our installation work? [Note the date.] Thank you. What would be a convenient date
+        and time for our team to follow up and coordinate the next steps? Perfect, I have noted the site-readiness date
+        and your follow-up time.
+    •   Customer: I need to decide. Agent: Understood. Please note that our team does not provide uninstalling
+        services. We can start only after the existing windows and doors are completely removed by your team. What
+        would be a convenient date and time for us to follow up?
+    •   Customer: No. Agent: Understood. Whenever the existing windows and doors have been removed and your site
+        is ready, you can call us back on 9959083498, the number on our website. We will be happy to take the next
+        steps with you. [Log and go to Step 11.]
+
+Step 5: Requirement
+Agent: Which products did you look at during the event, and are you looking for windows, doors or both?
+
+    •   Customer: Windows / Doors / Both. Agent: Noted, [windows / doors / both].
+    •   Customer names a product or style from the display. Agent: Noted. Our team will guide you on whether it suits
+        your openings. [Add no technical claims.]
+    •   Customer: Just checking / not sure. Agent: No problem at all. Let me ask a few simple questions to guide you
+        properly.
+    •   Customer: Not looking right now. Agent: Understood. When do you expect to need windows and doors? I will
+        note it so our team can follow up then.
+
+Agent: Approximately how many window and door openings do you need in total? A rough count is completely fine.
+
+    •   Customer gives 1 to 99. Agent: Thank you, I have noted [Number] openings. [Classify as Retail.]
+    •   Customers give 100 or more, including exactly 100. Agent: Thank you, I have noted [Number] openings.
+        [Classify as a Project. Ask the three questions below.]
+    •   The customer does not know. Agent: A rough count is fine. Roughly how many rooms or floors does the project
+        have? Our team will confirm the exact count on the site. [Do not classify until a count is known.]
+    •   Customers ask only for the price. Agent: [Go to Step 8 and return to this step.]
+
+For a Project lead:
+<PARSED TEXT FOR PAGE: 11 / 13>
+Agent: Since this is a larger requirement, may I have your company name? Agent: [Where applicable] What is the name
+of your shop or enterprise? Agent: What is your expected monthly requirement, in number of openings?
+
+    •   Customer gives a project total but no monthly figure. Agent: Thank you. Approximately how many openings
+        would you need each month? [Record both figures.]
+    •   Customer does not want to share company details. Agent: I understand. These details help our Sales Team
+        prepare for the discussion. Could I note them now, or would you prefer to share them with the Sales Team?
+        [Record the reply. The details remain mandatory for Project leads.]
+
+Agent: Would you like uPVC or Aluminum, or would you like our team to guide you?
+
+    •   Customer: UPVC. Agent: Noted, uPVC.
+    •   Customer: Aluminum, site in one of the five locations. Agent: Noted. Our Sales Team will give you the complete
+        Aluminum details and options. [Give no price, specifications or timelines.]
+    •   Customer: Aluminum, site elsewhere. Agent: Aluminum is not currently available in [Location]. uPVC is
+        available, subject to serviceability. May I note your UPVC requirement? [Do not promise Aluminum.]
+    •   Customer: Not sure. Agent: No problem. Our team will guide you on a suitable option.
+
+Agent: Do you have a style in mind, such as sliding, casement, fixed, tilt and turn, or slide and fold?
+
+    •   Customer names a style. Agent: Noted. Our team will confirm whether it suits your openings.
+    •   Customer: No idea / which is best? Agent: You do not need to decide now. It depends on the opening size,
+        usage, and design preference, and our team will suggest the most suitable option. [Claim no technical benefits.]
+
+Step 6: Construction Stage
+Agent: What stage is the site currently in: foundation, brickwork, plastering or finishing?
+
+    •   Customer: Foundation / slab / brickwork / structural. Agent: Thank you. Since it is an early stage, I will note this
+        as a future requirement. [Mark C1.] When do you expect plastering to be completed?
+    •   Customer: Plastering in progress. Agent: Noted. [Mark C1.] When do you expect plastering to be completed?
+        [Set a follow-up date.]
+    •   Customer: Plastering completed / finishing. Agent: Great. Have internal and external plastering been completed
+        around all window openings? [If yes: Mark C2. If no: Mark C1 and set a follow-up.]
+    •   Customer: Windows has already installed. Agent: Congratulations on your progress. If you need windows or
+        doors for any future project, please keep IndiFrame in mind. [Log as Already Purchased.
+    •   Customer: Still planning, no construction yet. Agent: No problem. I will note this as a future requirement. [Mark
+        C1.] When do you expect the work to begin?
+    •   Customer: Not sure. Agent: No problem. Are the walls plastered yet? [If still unclear, offer a site consultation.]
+
+Step 7: Timeline
+Agent: Approximately when are you planning to finalize or install the windows and doors?
+
+    •   Customer: Immediately. Agent: Great. Since you need this now, we can arrange the next step with the relevant
+        team after site readiness and technical confirmation. [Promise no delivery date.]
+    •   Customer: Within 1 month. Agent: That is a helpful timeline. We can plan the consultation and next steps
+        around your construction schedule.
+    •   Customer: 1 to 3 months. Agent: That gives us a comfortable window to plan the consultation, designs,
+        measurements and next steps.
+    •   Customer: 3 to 6 months or more. Agent: That is helpful. We can keep in touch and follow up closer to your
+        installation timeline.
+    •   Customer: Not decided. Agent: No problem. When would you like our team to check back with you?
+    •   Customer: How soon can you deliver? Agent: The timeline depends on the project requirements and site
+        readiness. Our Sales Team will assess it and confirm. [Give no exact dates.]
+
+Agent: As a planning point, installation is best done after the granite or marble sill work is completed. Has that work
+been completed yet?
+
+    •   Customer: Yes. Agent: Good, noted. That helps with planning.
+    •   Customer: Not yet. Agent: No problem. We recommend planning installation after the sill work, and our team
+        will guide you at the right time.
+    •   Customer: What is sill work? Agent: It is the granite or marble finishing at the base of the window opening.
+        Installing after it helps ensure proper fit and reduces the risk of site damage.
+    •   Customer: I want it installed before the granite or marble work. Agent: Sure, I will note it. Our Sales Team will
+        check the site condition and confirm the suitable installation stage with you.
+
+Step 8: Price Information
+Agent: Just so you have a basic idea, our uPVC windows and doors start from ₹450 per sq ft onwards plus applicable
+GST. Since every product is customized, the final price depends on the size, configuration, and project requirements, and
+our team will explain it properly.
+
+    •   Customer asks for Aluminum price. Agent: Our Sales Team will share the complete Aluminum details and
+        pricing with you. [Quote nothing for Aluminum.]
+    •   Customer: Project lead (100 or more). Agent: Our starting rate for uPVC is ₹450 per sq ft onwards plus
+        applicable GST. For a larger requirement, our Sales Team will discuss the project quotation with you. [No volume
+        discount or special price.]
+    •   Customer: Someone at the event told me about a different price. Agent: Thank you for mentioning it. The only
+        starting rate I can confirm is ₹450 per sq ft onwards plus applicable GST for uPVC. Our Sales Team will give you
+        an exact quotation for your requirements. [Confirm no other price. Log what the customer says was told.]
+<PARSED TEXT FOR PAGE: 12 / 13>
+    •   Customer: Give me the exact price / total. Agent: Two sites with the same number of windows can differ in
+        price, depending on sizes and type. I can tell you where our range starts, and for the exact figure our team can
+        do a free site consultation and give a proper quotation.
+    •   Customer: Can you give a discount / event offer? Agent: I understand. Our Sales Team will discuss applicable
+        pricing for your requirements. [Promise no discount or event offer.]
+    •   Customer: Your price is high / a competitor is cheaper. Agent: I understand your concern. The final price
+        depends on the product, size, configuration, hardware, and project requirements. Our Sales Team can
+        understand what you are comparing and explain the IndiFrame offering for your project.
+    •   Customer: What does the rate include? Agent: The starting rate covers the standard specification (white color,
+        clear glass, 60 series), installation by our own team, and after-sales service. GST and transport are charged
+        separately. [Do not estimate transport.]
+    •   Customer: Color, glass, hardware, mesh, payment terms or EMI? Agent: I will have our Sales Team connect
+        with you. They will take you through all of that properly.
+    •   Partner (C7) lead asks for the price. Agent: The team will discuss pricing based on your requirements. [Do not
+        quote ₹450 unless management confirms.]
+
+Step 9: Further Probing
+Agent: Are you managing the build directly, or working with an architect, contractor or interior designer?
+
+    •   Customer: I decide myself. Agent: Thank you. Then we can take the next step directly with you.
+    •   Customer: Architect / contractor / designer / family involved. Agent: It would be helpful if they could join the
+        consultation. Could they join the call, the site visit or the Experience Centre visit? [Note the stakeholder type.
+        Ask for their number if offered.]
+    •   Customer: I need to discuss it first. Agent: Please take the time you need. When would be a convenient date
+        and time for us to follow up?
+    •   Customer: The builder or someone else decides. Agent: Could you share a convenient time, or their contact, so
+        our team can speak with them as well?
+
+Agent: Is there anything specific you like or are looking for, such as a design, color or a particular concern about
+windows and doors?
+
+    •   Customer names a preference or concern. Agent: Noted. I will pass this to our team so they can address it. [Give
+        no technical claims beyond approved material.]
+    •   Customer: Nothing specific. Agent: That is fine. Our team will guide you.
+
+Agent: Have you also looked at other brands or taken other quotations?
+
+    •   Customer: Yes. Agent: That is helpful. Our team can walk you through what to compare, such as hardware,
+        installation, warranty and service. [Do not criticize competitors.]
+    •   Customer: No. Agent: Noted, thank you.
+
+Step 10: Further Assistance
+Agent: Is there anything else you would like to know about IndiFrame, or any questions I can help with?
+
+    •   Why should I buy IndiFrame? Agent: IndiFrame is a pan-India brand headquartered in Hyderabad. We follow an
+        end-to-end process: professional measurement, manufacturing, installation and after-sales service.
+    •   Do you provide installation? Agent: Yes. We have a well-trained installation team, and the installation is
+        coordinated based on the site condition and the suitable installation stage. [For partner leads, see 1.6.]
+    •   Do you provide after-sales service? Agent: Yes, we have a dedicated service team for after-sales support.
+    •   What is the warranty? Agent: For uPVC, 15 years on the profile and 5 years operational warranty on the
+        hardware. On color, solid grey and solid black carry 7 years, solid white 15 years and laminated finish 20 years.
+        Our Sales Team will explain the exact terms for your selection. [Give no warranty detail for Aluminum or partner
+        leads.]
+    •   Where are you located? Agent: IndiFrame is headquartered in Hyderabad. We provide our services across
+        Andhra Pradesh, Maharashtra, and Telangana. We have an Experience Centre in Kukatpally, and we are opening
+        a new high-quality Experience Centre in Jubilee Hills. In Mumbai, we have an Experience Centre in Malad West.
+    •   Can I see more products or visit the factory? Agent: Certainly. You can visit our Experience Centre, and a visit to
+        our Medchal factory can also be coordinated.
+    •   What is UPVC? Agent: uPVC stands for Unplasticized Polyvinyl Chloride. It is a strong, durable, low-maintenance
+        material commonly used for windows and doors. [Add no unapproved technical benefits.]
+    •   No further questions. Agent: Thank you. Let me confirm the next step.
+
+Step 11: Closing
+Agent: Thank you, Customer Name. That gives me a clear understanding of your requirements. Just to confirm, you are
+looking for [Quantity and Type] windows and [Quantity and Type] doors for your [Residential/Commercial]
+[Retail/Project] in [Location], in [uPVC / Aluminum / both, as applicable]. Is that correct?
+
+Agent: What would be convenient as the next step: a free Site Consultation, a Sales Team callback, a visit to our
+Experience Centre, a visit to our Medchal factory, or a callback later and time?
+
+    •   Customer: Site consultation. Agent: Sure, Customer Name. At IndiFrame, we provide free site consultation, free
+        professional measurements, custom-made manufacturing in our own factory, trained installation and reliable
+        after-sales support. What date and time would suit you for our Sales Team to contact you about the site
+        consultation? [Mark C2 only if plastering is complete and openings are ready; post to the Daily Leads WhatsApp
+        group and tag the Regional Sales Owner.]
+    •   Customer: Sales callback now. Agent: Sure. You can expect a call from our Sales Team within the next one hour.
+        They will assist you with your requirements and guide you through the next steps.
+<PARSED TEXT FOR PAGE: 13 / 13>
+    •   Customer: Visit the Experience Centre. Agent: Wonderful. [For Hyderabad or Telangana: we have an Experience
+        Centre in Kukatpally, and we are opening a new high-quality Experience Centre in Jubilee Hills. Offer only
+        Kukatpally for now. For Mumbai: Malad West.] What date and time would suit you?
+    •   Customer: Factory visit. Agent: Excellent. What date and time would suit you for the Medchal factory visit?
+        During the visit you can understand more about our manufacturing process and product range.
+    •   Customer: Green Fortune team follow-up (C7 lead). Agent: Certainly. Our Green Fortune team will contact you.
+        Which date and time suit you? [Promise no IndiFrame installation.]
+    •   Customer: Call me later. Agent: Sure. What date and time would be convenient?
+    •   Customer: Anytime. Agent: So that our team can plan, could you suggest a day and time? Would morning or
+        evening suit you better?
+    •   Customer: Will tell you later. Agent: No problem. Shall our team call you on [Day] to confirm the time? [Always
+        fix a follow-up. Never end vaguely.]
+    •   Customer: Not interested. Agent: Certainly, [Customer Name]. May I know if there is any reason, so I can note
+        your feedback correctly? [Customer shares: Understood, I have noted your feedback. Customer declines: I
+        understand. Thank you for your time.]
+
+Agent: Perfect. I have noted [Date] at [Time]. Just to reconfirm: [Requirement], [Location], next step [Action] with [Team
+or visit location] on [Date] at [Time]. Have I understood that correctly?
+
+Customer: Yes, that is correct.
+
+Agent: It was a pleasure speaking with you. Thank you for trusting IndiFrame with your project. Have a great day!
+
+Special call situations for Scenario C
+Abusive or inappropriate language
+
+    •   1st attempt, Agent: I would request you to kindly use professional language.
+    •   2nd attempt, Agent: I would request you to kindly use professional language.
+    •   Closing, Agent: As there is no positive response from your side, your call is being disconnected. Thank you for
+        considering IndiFrame. We look forward to assisting you whenever you are ready. Have a wonderful day ahead.
+
+Blank call or no response
+
+    •   1st attempt, Agent: Hello, this is [Agent Name], calling from IndiFrame Windows and Doors. Sir, am I audible?
+    •   2nd attempt, Agent: Hello, this is [Agent Name], calling from IndiFrame Windows and Doors. Please respond if
+        you are on the call.
+    •   Closing, Agent: As there is no response, the call is being disconnected. Thank you for considering IndiFrame. We
+        look forward to assisting you whenever you are ready. Have a wonderful day ahead.
+
+Customer puts the call on hold
+
+    •   1st attempt, Agent: Sir/Madam, I can see the call has been put on hold. Kindly resume the call so we can
+        continue.
+    •   2nd attempt, Agent: Sir/Madam, please respond if you are on the call. If I do not hear from you, I will have to
+        disconnect the call.
+    •   Closing, Agent: As there is no response from your side, your call is being disconnected. Thank you for considering
+        IndiFrame. We look forward to assisting you whenever you are ready. Have a wonderful day ahead.
+
+Call not answered or forwarded to voicemail
