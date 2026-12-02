@@ -70,7 +70,7 @@ support customers.
 
 Approved customer-facing response:
 
-        "Sir/Ma'am, wahan hamari team local fabricators ke saath coordinate karke customers ko support karti hai. Aapki location aur requirement ke according hum aapko Green Fortune Fabricator team se connect kar sakte hain.
+        ""Sir/Ma'am, wahan hamari team local fabricators ke saath coordinate karke customers ko support karti hai. Aapki location aur requirement ke according hum aapko Green Fortune Fabricator team se connect kar sakte hain."
 
     •   Explain this openly. Do not call Green Fortune an "authorized partner" or an outside company.
     •   Do not promise that Indi Frame's own installation team will serve these locations.
