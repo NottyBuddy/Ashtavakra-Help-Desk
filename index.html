@@ -966,13 +966,13 @@ function buildCurrentPageContext(){
 function buildAssistContext(question){
  const normalize=v=>String(v??"").toLocaleLowerCase().normalize("NFKC");
  const query=normalize(question).trim();
- const words=[...new Set((query.match(/[\\p{L}\\p{N}₹]+/gu)||[]).filter(w=>w.length>1))];
+ const words=[...new Set((query.match(/[\p{L}\p{N}₹]+/gu)||[]).filter(w=>w.length>1))];
  const chunks=[];
  const add=(source,value)=>{
-  const raw=String(value??"").replace(/\\r/g,"");
-  const parts=raw.split(/\\n\\s*\\n|(?<=[.!?।])\\s+|\\n/).map(x=>x.trim()).filter(x=>x.length>24);
+  const raw=String(value??"").replace(/\r/g,"");
+  const parts=raw.split(/\n\s*\n|(?<=[.!?।])\s+|\n/).map(x=>x.trim()).filter(x=>x.length>24);
   for(const text of parts){
-   const low=normalize(text),tokens=low.match(/[\\p{L}\\p{N}₹]+/gu)||[];
+   const low=normalize(text),tokens=low.match(/[\p{L}\p{N}₹]+/gu)||[];
    if(!tokens.length)continue;
    let score=0,matched=0;
    for(const w of words){
@@ -995,11 +995,11 @@ function buildAssistContext(question){
    if(content)add("Approved December 2026 Source · "+doc.name,content);
   }
  }
- const greenFortuneIntent=/green\\s*fortune|fabricator|c7|outside.{0,20}(service|coverage)|service.{0,20}(area|coverage)/i.test(query);
+ const greenFortuneIntent=/green\s*fortune|fabricator|c7|outside.{0,20}(service|coverage)|service.{0,20}(area|coverage)/i.test(query);
  if(greenFortuneIntent){
   chunks.unshift({
    source:"Approved December 2026 Rule · Green Fortune",
-   text:"Approved customer-facing wording: \\"Sir/Ma'am, wahan hamari team local fabricators ke saath coordinate karke customers ko support karti hai. Aapki location aur requirement ke according hum aapko Green Fortune Fabricator team se connect kar sakte hain.\\" Green Fortune is part of IndiFrame's own company. For C7 / outside-direct-installation leads, route to the Green Fortune team (B2F). Do not describe it as an authorised partner or external company. Do not promise IndiFrame's own measurement, manufacturing, installation, warranty or after-sales support. Do not quote ₹450 unless management confirms.",
+   text:"Approved customer-facing wording: “Sir/Ma'am, wahan hamari team local fabricators ke saath coordinate karke customers ko support karti hai. Aapki location aur requirement ke according hum aapko Green Fortune Fabricator team se connect kar sakte hain.” Green Fortune is part of IndiFrame's own company. For C7 / outside-direct-installation leads, route to the Green Fortune team (B2F). Do not describe it as an authorised partner or external company. Do not promise IndiFrame's own measurement, manufacturing, installation, warranty or after-sales support. Do not quote ₹450 unless management confirms.",
    score:10000,ratio:1
   });
  }
@@ -1021,7 +1021,7 @@ function buildAssistContext(question){
   seen.add(key);selected.push(item);total+=item.length+2;sourceCounts.set(c.source,(sourceCounts.get(c.source)||0)+1);
   if(selected.length>=16)break;
  }
- return selected.join("\\n\\n");
+ return selected.join("\n\n");
 }
 function extractPostalSearchTerm(question){
  const pin=String(question||"").match(/\b[1-9][0-9]{5}\b/);if(pin)return pin[0];
