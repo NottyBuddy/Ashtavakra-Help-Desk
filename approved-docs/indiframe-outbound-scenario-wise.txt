@@ -29,9 +29,7 @@ locations where Indi Frame's direct installation service is unavailable, our Gre
 fabricators, who help provide service there. Never promise that Indi Frame's own installation team will serve those
 locations. Approved customer response:
 
-Agent: Sir/Madam, Green Fortune is also part of our company. In locations where our direct IndiFrame installation
-service is currently unavailable, our Green Fortune team coordinates with local fabricators to support customers. Based
-on your location and requirements, we can connect you with the appropriate team.
+Agent: Sir/Ma'am, wahan hamari team local fabricators ke saath coordinate karke customers ko support karti hai. Aapki location aur requirement ke according hum aapko Green Fortune Fabricator team se connect kar sakte hain.
 
 For these leads, log C7 (ROUTE TO B2F). Do not quote ₹450 unless management confirms; the partner team explains
 pricing. Do not promise IndiFrame measurement, installation, warranty or after-sales support on partner leads.
@@ -92,10 +90,7 @@ Agent: Which specific city and area or locality is your construction site locate
     •   Customer gives another location where service is available. Agent: Thank you. In [Location], uPVC windows and
         doors are available. Aluminum is not currently available in [Location]. [Check serviceability by area and PIN code
         in CRM.]
-    •   Customer gives a location where direct installation is unavailable. Agent: Sir/Madam, Green Fortune is also
-        part of our company. In locations where our direct IndiFrame installation service is currently unavailable, our
-        Green Fortune team coordinates with local fabricators to support customers. Based on your location and
-        requirements, we can connect you with the appropriate team. Is that okay with you? [If yes: log C7 and continue
+    •   Customer gives a location where direct installation is unavailable. Agent: Sir/Ma'am, wahan hamari team local fabricators ke saath coordinate karke customers ko support karti hai. Aapki location aur requirement ke according hum aapko Green Fortune Fabricator team se connect kar sakte hain. Is that okay with you? [If yes: log C7 and continue
         Steps 4 to 11 on this call. If not,
         Agent: I understand. Would you like our Sales Team to call you to explain the options?
     •   Customers give only the city. Agent: Could you please share the area or locality, or the PIN code, so I can
@@ -408,10 +403,7 @@ the site?
     •   Customer confirms another location where service is available. Agent: Thank you. In [Location], uPVC windows
         and doors are available. Aluminum is not currently available in [Location]. [Check serviceability by area and PIN
         code in CRM.]
-    •   Customer gives a location where direct installation is unavailable. Agent: Sir/Madam, Green Fortune is also
-        part of our company. In locations where our direct IndiFrame installation service is currently unavailable, our
-        Green Fortune team coordinates with local fabricators to support customers. Based on your location and
-        requirements, we can connect you with the appropriate team. Is that okay with you? [If yes: log C7 and continue
+    •   Customer gives a location where direct installation is unavailable. Agent: Sir/Ma'am, wahan hamari team local fabricators ke saath coordinate karke customers ko support karti hai. Aapki location aur requirement ke according hum aapko Green Fortune Fabricator team se connect kar sakte hain. Is that okay with you? [If yes: log C7 and continue
         Steps 4 to 11 on this call. If not, Agent: I understand. Would you like our Sales Team to call you to explain the
         options? Then go to Step 11.]
     •   Customer: The location is different. Agent: Thank you for letting me know. What is the correct city and area?
